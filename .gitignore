@@ -1,0 +1,28 @@
+# Blender models, archives, and temporary files
+*.blend
+*.blend1
+*.blend2
+*.blend.writing
+*.zip
+*.tar.xz
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Dev docs, internal READMEs, QA HTML templates
+/開發文檔/
+/模型/scripts/**/README.md
+/模型/scripts/**/*.html
+
+# External assets, backups, and non-showcase renders
+/素材/
+/模型/backups/
+/模型/renders/*
+!/模型/renders/final_showcase/
+!/模型/renders/final_showcase_v2_day/
+!/模型/renders/final_showcase_v2_dusk/
