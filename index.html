@@ -1,0 +1,1046 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>空港校区 · 建筑图册</title>
+<style>*{box-sizing:border-box}
+:root{--paper:#f6f6f2;--ink:#172e2b;--muted:#526963;--line:#d5ddd6;--pine:#125e50;--light:#e2eee9;--edge:clamp(18px,3.3vw,76px);--cut:46%;--zoom:1;--x:0px;--y:0px}
+html{font:15px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper);-webkit-text-size-adjust:100%;scrollbar-color:#b2beb7 transparent}
+body,p,h1,h2,h3{margin:0}
+[hidden]{display:none!important}
+button,input,textarea{font:inherit;color:inherit;background:none;border:0;border-radius:0;min-width:0;padding:0}
+button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:550}
+button:disabled{opacity:.5;cursor:default}
+a{text-decoration:none;color:inherit}
+button:hover,a:hover{color:var(--pine)}
+:focus-visible{outline:3px solid #ba6324;outline-offset:3px}
+button,.item{transition:color .15s,background-color .15s,border-color .15s}
+.ic,.mark{display:inline-block;width:20px;height:20px;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;fill:none;stroke-width:1.7;flex:none}
+svg{pointer-events:none}
+header{border-bottom:1px solid var(--line);background:#fbfbf8}
+.bar,main{width:min(100%,2090px);margin:auto;padding:0 var(--edge)}
+.bar{height:85px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.mast{display:flex;gap:15px;align-items:center;line-height:1}
+.mark{width:40px;height:43px;color:var(--pine);stroke-width:2.25}
+.mast small{font-size:12px;letter-spacing:2.8px;font-weight:500;color:var(--muted)}
+.mast strong{display:block;font-size:21px;font-weight:635;letter-spacing:1.35px;margin-top:8px}
+.divide{font-weight:300;color:#93a19a;margin:0 5px}
+nav{display:flex;align-items:stretch;gap:clamp(18px,2.9vw,55px);align-self:stretch;margin-right:7%}
+nav button{position:relative;font-size:15px;letter-spacing:.6px;color:#556964;white-space:nowrap}
+nav button[aria-current]{color:var(--pine);font-weight:680}
+nav button[aria-current]:after{content:"";height:3px;position:absolute;inset:auto 0 0;background:var(--pine)}
+#about{color:var(--muted);font-size:13px;padding:10px 0}
+#about:hover{color:var(--pine)}
+#about .ic{height:18px;width:18px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(290px,22vw,411px);gap:clamp(26px,3.4vw,72px);padding-block:clamp(22px,2.1vw,41px) 35px}
+aside,section{min-width:0}
+.heading,.step,.annotation,#asset,#compareBar,#attributes,#railhead>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:1em}
+.heading{margin-bottom:19px;align-items:flex-end}
+.heading>div:first-child{min-width:0}
+#index{font:600 12px/1.4 "Segoe UI","Microsoft YaHei",sans-serif;letter-spacing:1.4px;color:var(--pine);margin-bottom:6px}
+h1,h2{font-weight:640}
+h1{font-size:clamp(26px,2.15vw,42px);line-height:1.34;letter-spacing:.055em;font-family:"STZhongsong","Songti SC","SimSun","Noto Serif CJK SC",serif}
+.step{gap:7px;flex:none;padding-bottom:2px}
+#count,#size,.code,.num{font-variant-numeric:tabular-nums;letter-spacing:.75px}
+#count{font-size:14px;margin:0 10px 0 0;color:var(--muted)}
+.square{border:1px solid #c9d4ce;width:36px;height:36px;border-radius:50%;background:transparent}
+.square:hover{background:var(--light);border-color:#95b5ab}
+.square .ic{width:17px}
+#frame{position:relative}
+#view{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:5px;isolation:isolate;user-select:none;background:#daddd6;box-shadow:0 1px 4px #0b292515;touch-action:pan-y pinch-zoom}
+#surface{position:absolute;inset:0}
+#surface img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0;transform:translate(var(--x),var(--y)) scale(var(--zoom));pointer-events:none;user-select:none}
+#before{clip-path:inset(0 calc(100% - var(--old)) 0 0)}
+#scrub{position:absolute;inset:0;pointer-events:none}
+#range{position:absolute;left:0;width:100%;height:100%;opacity:0;cursor:ew-resize;pointer-events:auto;touch-action:pan-y}
+#view.zoom{touch-action:none;cursor:grab}
+#view.drag{cursor:grabbing}
+#view.zoom #range{width:44px;left:clamp(0px,calc(var(--cut) - 22px),calc(100% - 44px));touch-action:none}
+#line{position:absolute;left:var(--cut);height:100%;width:2px;transform:translateX(-50%);background:#fff;box-shadow:0 0 3px #071c1a66}
+#line b{display:flex;align-items:center;justify-content:center;background:#fff;color:var(--ink);position:absolute;left:0;top:50%;transform:translate(-50%,-50%);border-radius:50%;width:43px;height:43px;box-shadow:0 1px 9px #071c1a44}
+#line .ic{width:15px;height:17px;stroke-width:2.25}
+#scrub:focus-within #line b{outline:3px solid var(--pine)}
+#view.pure #line{display:none}
+.tag,#compass,#tools,#scale,#wait,#fail{position:absolute;background:#0a1c1cd1;color:#fff;border-radius:4px}
+.tag{top:16px;padding:5px 13px;letter-spacing:1px;font-size:12px;line-height:1.65}
+.tag.left{left:16px}
+.tag.right{right:16px;background:#0b5246e8}
+#tools{display:flex;gap:1px;bottom:15px;right:15px;padding:3px;box-shadow:0 1px 7px #071c1a15}
+#tools button,#close{width:35px;height:33px;color:white;border-radius:3px}
+#tools .ic,#close .ic{width:18px;height:18px}
+#tools button:enabled:hover,#close:hover{background:#ffffff30}
+#large{position:relative;margin-left:5px}
+#large:before{content:"";height:53%;top:23%;width:1px;position:absolute;left:-3px;background:#ffffff55}
+#wait,#fail{inset:50% auto auto 50%;transform:translate(-50%,-50%);padding:9px 14px;font-size:13px}
+#fail{min-width:56%;text-align:center}
+#compareBar{margin-top:11px;gap:7px}
+.seg{display:flex;background:#e4e9e5;gap:1px;border-radius:6px;padding:3px}
+.seg button{padding:6px 15px;font-size:13px;border-radius:4px;color:var(--muted)}
+.seg button[aria-current]{color:var(--pine);background:#fff;box-shadow:0 1px 3px #15302b20}
+#pairTitle{font-size:12px;letter-spacing:.25px;color:var(--muted)}
+#modes{display:flex;align-items:stretch;gap:6px;margin-top:14px;flex-wrap:wrap}
+#modes button,#filter button{font-size:13px;padding:6px 12px;border-radius:4px;line-height:1.55}
+#modes .ic{width:16px;height:16px}
+#modes button{background:#ffffff9c;border:1px solid var(--line)}
+#modes button[aria-current],.action,#jump button.action:hover{color:white;background:var(--pine);border-color:var(--pine)}
+#modes button:not([aria-current]):hover,#filter button:hover{background:var(--light)}
+.annotation{padding:21px 0;gap:25px}
+.captionHead{display:flex;align-items:center;gap:4px 13px;flex-wrap:wrap}
+#basis{margin:-4px 0;padding:5px 0;display:inline-flex;gap:5px;font-size:13px;color:var(--pine);line-height:1.6;background:transparent}
+#basis:hover{text-decoration:underline;text-underline-offset:4px}
+#basis .ic{width:16px;height:16px}
+#twilight{font-size:13px;line-height:1.6;gap:5px;color:#854624;margin:-4px 0;padding:5px 0}
+#twilight:hover{text-decoration:underline;text-underline-offset:4px}
+#twilight .ic{width:17px;height:17px}
+#twilight[aria-pressed="true"]{color:#81411d}
+#sources{width:min(534px,91vw);overscroll-behavior:contain}
+#sources small{font-size:12px;color:var(--pine);letter-spacing:1px}
+#sources h2{margin-top:6px;line-height:1.5}
+#sources h3{color:var(--pine);font-size:14px;margin-top:21px}
+#sources .sourceNote{font-size:12px;color:var(--muted);margin-top:16px}
+#originals{border-top:1px solid var(--line);margin-top:21px;padding-top:10px}
+#originals a{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;padding:9px 0;line-height:1.6;text-decoration:none;font-size:14px}
+#originals a:hover{text-decoration:underline;text-underline-offset:4px}
+#originals a::after{content:"↗";font-size:17px}
+#where{font-size:13px;color:var(--pine);font-weight:600;line-height:1.45}
+#note{color:#384c46;margin-top:7px;line-height:1.82;font-size:14px;max-width:60em}
+#jump{display:flex;gap:9px;align-items:center;flex:none;flex-wrap:wrap}
+#jump button,.action{padding:9px 16px;border-radius:5px;white-space:nowrap;letter-spacing:.1px;font-size:14px}
+#jump button:not(.action){background:#e4ebe6}
+#jump button.action:hover{background:#08483e}
+#jump .ic{width:17px;height:17px}
+#stats{display:flex;padding:18px 0;border-block:1px solid var(--line);margin-bottom:18px}
+#stats>div{flex:1;display:flex;gap:3px;flex-direction:column;padding-left:clamp(15px,2.6vw,52px);border-left:1px solid var(--line)}
+#stats>div:first-child{padding:0;border:0}
+#stats span,#asset small{font-size:12px;letter-spacing:.7px;color:var(--muted)}
+#stats strong{font-size:21px;line-height:1.4;font-weight:575;font-variant-numeric:tabular-nums}
+#stats small{font-size:12px;font-weight:500;margin-left:5px}
+#asset{gap:14px;font-size:13px}
+#asset>div{min-width:0;display:flex;gap:9px;align-items:baseline}
+#asset small{white-space:nowrap}
+#filename{word-break:break-all}
+#copyPath{flex:none;gap:5px;color:var(--pine);padding:6px 0}
+#copyPath .ic{width:15px;height:15px}
+.fineprint{font-size:12px;line-height:1.75;color:var(--muted);margin-top:13px}
+aside{border-left:1px solid var(--line);padding-left:clamp(19px,2vw,35px);display:flex;flex-flow:column;position:sticky;top:24px;align-self:start;height:calc(100dvh - 146px);min-height:435px}
+h2{font-size:19px;line-height:1.49;letter-spacing:.5px}
+#size{font-size:12px;color:var(--muted)}
+#searchbox{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:5px;padding:8px 10px;margin-top:16px;gap:9px}
+#searchbox .ic{color:var(--muted);width:17px;height:17px;stroke-width:1.8}
+#query{outline:none;font-size:13px;flex:1}
+#query::placeholder{color:#71827d}
+#searchbox:focus-within{border-color:var(--pine)}
+#filter{display:flex;flex-wrap:wrap;gap:3px 2px;margin-top:12px}
+#filter button{font-size:12px;color:var(--muted);padding:5px 8px;min-width:32px}
+#filter button[aria-current]{font-weight:650;background:#d3e6dc;color:#124f46}
+#list{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;margin-top:14px;padding:0 5px 6px 0}
+.item{width:100%;display:grid;grid-template-columns:clamp(77px,6.3vw,112px) minmax(0,1fr);gap:13px;align-items:center;text-align:left;padding:10px 9px;border-radius:4px;margin-bottom:4px;position:relative}
+.item:hover{background:#e9eee9}
+.item[aria-current]{background:#deeae3;color:#114f43}
+.item[aria-current]:before{content:"";position:absolute;inset:10px auto 10px 0;width:3px;border-radius:1px;background:var(--pine)}
+.item img{display:block;width:100%;border-radius:3px;aspect-ratio:16/9;object-fit:cover;background:#bfc7c1}
+.item span{min-width:0}
+.item .code,.item strong{display:block}
+.item .code{font:500 11px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--muted);margin-bottom:4px}
+.item strong{font-size:14px;line-height:1.48;letter-spacing:.06px;font-weight:590}
+.item:focus-visible{outline-offset:-2px}
+.empty{padding:30px 8px;color:var(--muted);font-size:14px}
+#pins{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;left:calc(50% + var(--x) + (var(--px) - 50%) * var(--zoom));top:calc(50% + var(--y) + (var(--py) - 50%) * var(--zoom));transform:translate(-50%,-50%);min-width:31px;height:21px;font:700 11px/1 "Segoe UI",sans-serif;border-radius:5px;background:#fffffaf5;color:#19352b;pointer-events:auto;box-shadow:0 1px 5px #0007;border:1px solid white;padding:0 4px}
+.pin:hover,.pin:focus-visible,.pin[aria-current]{z-index:2;background:#8c421c;color:#fff}
+.pin[aria-current]{box-shadow:0 0 0 3px #ffda7f}
+#compass{top:14px;left:14px;display:flex;align-items:center;flex-direction:column;gap:2px;padding:5px 10px;font-size:10px;pointer-events:none}
+#compass svg{width:16px;height:23px}
+#scale{bottom:13px;left:14px;font-size:10px;width:calc(9.27644% * var(--zoom));text-align:center;padding:2px 0;border-bottom:2px solid white;border-radius:0;pointer-events:none}
+body.wide{overflow:hidden}
+body.wide #frame{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:20;background:#101817;color:#fff}
+.wide #view,.wide #view #range{touch-action:none}
+.wide #view{width:min(100vw,calc((100dvh - 116px)*16/9));border-radius:0}
+.wide #attributes,.wide #compareBar{display:flex!important;width:min(96vw,calc((100dvh - 116px)*16/9));font-size:14px;height:48px;flex:none}
+.wide #attributes{order:-1}
+.wide #compareBar[hidden]{display:none!important}
+.wide #pairTitle{color:#d1dbd6}
+dialog{border:0;color:var(--ink);background:var(--paper);padding:clamp(20px,4vw,42px);max-width:min(560px,91vw);border-radius:10px;box-shadow:0 16px 100px #031f1a30;max-height:88dvh}
+dialog::backdrop{background:#091b18a6}
+dialog .heading{align-items:center}
+dialog h3{font-size:15px;line-height:1.6;margin:20px 0 6px}
+dialog p,dialog a{font-size:14px;color:#405850;line-height:1.85;margin-top:6px}
+dialog a{display:inline-block;text-decoration:underline;color:var(--pine);margin-top:20px}
+textarea{width:100%;border:1px solid var(--line);margin:14px 0;resize:none;font-size:14px;padding:10px;overflow-wrap:anywhere}
+#toast{position:fixed;z-index:32;bottom:27px;left:50%;transform:translate(-50%,0);color:white;background:#123d34;box-shadow:0 3px 23px #1028202b;border-radius:5px;font-size:14px;padding:10px 18px;pointer-events:none}
+#toast:empty{display:none}
+@media(max-width:1150px){
+.bar{height:78px}
+main{grid-template-columns:minmax(0,1fr) 260px;gap:24px}
+nav{margin:0}
+aside{padding-left:16px}
+.item{gap:9px;padding:8px;grid-template-columns:73px minmax(0,1fr)}
+.item strong{font-size:13px}
+.annotation{align-items:flex-start;flex-direction:column;gap:13px;padding:16px 0}
+}
+@media(max-width:920px){
+:root{--edge:20px}
+main{display:block;padding-top:20px}
+.bar{gap:12px}
+nav{gap:24px}
+aside{display:block;position:static;border-left:0;border-top:1px solid var(--line);padding:22px 0 0;margin-top:20px;height:auto;min-height:0}
+#list{display:grid;grid-template-columns:1fr 1fr;column-gap:12px;overflow:visible;align-items:stretch;padding-right:0}
+.item{grid-template-columns:90px minmax(0,1fr);gap:14px}
+.item strong{font-size:14px}
+#about span{display:none}
+.heading{margin-bottom:15px}
+#focus{scroll-margin-top:12px}
+}
+@media(max-width:650px){
+:root{--edge:15px}
+.bar{height:auto;display:grid;align-items:center;grid-template-columns:1fr 29px;gap:0;padding-top:16px}
+.mark{width:32px;height:36px}
+.mast{gap:9px}
+.mast strong{font-size:18px;margin-top:6px;letter-spacing:.55px}
+.mast small{font-size:10px;letter-spacing:2px}
+#about{grid-area:1/2}
+#about .ic{width:21px;height:21px}
+nav{grid-column:1/3;height:51px;margin-top:5px;justify-content:flex-start;gap:26px}
+nav button{font-size:14px}
+main{padding-top:16px}
+h1{font-size:clamp(20px,5.2vw,26px);letter-spacing:.02em}
+#index{font-size:11px;letter-spacing:1px}
+.heading{margin-bottom:12px;gap:8px}
+.step{gap:5px;padding-bottom:0}
+.square{width:30px;height:30px}
+#count{font-size:12px;margin-right:1px;letter-spacing:0}
+#list{grid-template-columns:1fr;gap:2px}
+.item{grid-template-columns:100px minmax(0,1fr)}
+#tools{bottom:7px;right:7px;padding:2px}
+#tools button{width:29px;height:28px}
+#tools .ic{width:16px;height:16px}
+.tag{font-size:10px;top:8px;padding:3px 9px}
+.tag.right{right:8px}
+.tag.left{left:8px}
+#line b{width:34px;height:34px}
+#line .ic{width:13px}
+.seg button{padding:6px 10px;font-size:12px}
+#pairTitle{font-size:11px;text-align:right}
+#compareBar{margin-top:8px}
+#modes{gap:5px;margin-top:11px}
+#modes button{font-size:12px;padding:5px 8px}
+#stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 0}
+#stats>div:nth-child(odd){padding-left:0;border-left:0}
+#stats strong{font-size:18px}
+#asset>div{display:block}
+#filename{display:block}
+#asset{font-size:12px}
+#note{font-size:14px;line-height:1.76}
+#compass{top:5px;left:5px;padding:2px 5px}
+#compass svg{width:12px;height:18px}
+#scale{font-size:9px;left:6px;bottom:6px}
+.pin{font-size:9px;padding:0 2px;min-width:22px;height:15px}
+}
+@media(max-width:390px){#count{display:none}.pin{font-size:8px;height:13px;min-width:19px;padding:0 1px}#pairTitle{max-width:38%}#query{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#gateControl{display:flex;align-items:center;gap:14px;min-height:42px;margin-top:9px;color:var(--pine);font-size:13px}
+#gateControl button{flex:none;font-weight:600;font-size:13px;padding:6px 12px;border-radius:6px;background:var(--light);color:var(--pine)}
+#gateControl button:hover,#gateControl button[aria-current]{background:var(--pine);color:white}
+#opening{flex:1;min-width:34px;width:0;accent-color:var(--pine);cursor:ew-resize;touch-action:pan-y;height:31px}
+#gateReadout{font-variant-numeric:tabular-nums;text-align:right;min-width:153px}
+.wide #gateControl{width:min(96vw,calc((100dvh - 116px)*16/9));color:#e6f5ed;min-height:38px;margin-top:6px}
+.wide #opening{accent-color:#68c4a9}
+@media(max-width:660px){#gateControl{gap:8px;flex-wrap:wrap}#gateReadout{min-width:0;font-size:12px}#gateControl button{padding:6px 8px;font-size:12px}}
+@media(max-width:466px){#gateReadout{flex-basis:100%;text-align:center}#gateControl{row-gap:1px}.wide #view{width:min(100vw,calc((100dvh - 125px)*16/9))}}
+/* Perspective viewer. Each face is a separate local Cycles render. */
+#view.looking{touch-action:none;cursor:grab;background:#273b37}
+#view.looking.drag{cursor:grabbing}
+#room{position:absolute;inset:0;perspective-origin:50% 50%;outline-offset:-3px;pointer-events:none}
+#cube{position:absolute;left:50%;top:50%;width:0;height:0;transform-origin:0 0;transform-style:preserve-3d;will-change:transform}
+#cube img{display:block;position:absolute;width:1024px;height:1024px;max-width:none;left:-512px;top:-512px;transform-origin:center;backface-visibility:hidden;pointer-events:none;transform:var(--rot) translateZ(-512px) scale(1.00390625)}
+#bearing,#lookHelp{position:absolute;background:#09201fd6;color:white;display:flex;align-items:center;border-radius:4px;pointer-events:none;font-size:13px;font-weight:525;line-height:1;font-variant-numeric:tabular-nums}
+#bearing{top:15px;left:15px;gap:8px;padding:7px 10px 7px 8px;letter-spacing:.3px}
+#needle{width:15px;height:19px}
+#lookHelp{bottom:15px;left:15px;height:39px;padding:0 14px;letter-spacing:.3px;gap:9px}
+#lookHelp svg{height:19px;width:19px}
+.wide #view.looking{width:100vw;height:calc(100dvh - 57px);aspect-ratio:auto}
+.wide #frame:has(#view.looking) #attributes{width:calc(100% - 42px);height:57px}
+@media(max-width:1150px){nav{gap:clamp(14px,2vw,29px)}}
+@media(max-width:990px){.bar{gap:16px}.mast{gap:10px}nav{gap:17px}nav button{font-size:14px}}
+@media(max-width:785px){nav{gap:16px}nav button{font-size:13px;letter-spacing:.1px}}
+@media(max-width:680px){nav{gap:12px}nav button{font-size:13px;letter-spacing:.1px}}
+@media(max-width:650px){
+ nav{justify-content:space-between;gap:10px}nav button{font-size:clamp(12px,3.5vw,15px);letter-spacing:.3px}
+ #bearing{top:8px;left:8px;font-size:11px;padding:5px 8px;gap:5px}
+ #needle{height:16px;width:13px}
+ #lookHelp{font-size:11px;bottom:7px;left:7px;height:32px;padding:0 9px;gap:5px}
+ #lookHelp svg{width:16px;height:16px}
+ #view.looking{aspect-ratio:6/5}
+ .wide #view.looking{height:calc(100dvh - 54px);aspect-ratio:auto}
+ .wide #frame:has(#view.looking) #attributes{width:calc(100% - 28px);height:54px}
+}
+@media(max-width:360px){nav{gap:6px}nav button{font-size:12px}#lookHelp svg{display:none}}
+
+#station{position:absolute;left:calc(50% + var(--x) + (var(--px) - 50%) * var(--zoom));top:calc(50% + var(--y) + (var(--py) - 50%) * var(--zoom));width:72px;height:72px;z-index:3;pointer-events:none;transform:translate(-50%,-50%) rotate(var(--az));filter:drop-shadow(0 1px 3px #0006)}
+#station svg{display:block;width:100%;height:100%}
+#jump{max-width:47%}
+#jump button{white-space:normal}
+@media(max-width:920px){#jump{max-width:100%}}
+@media(max-width:550px){#jump button{font-size:12px;padding:8px 10px}#jump{gap:6px}#station{width:58px;height:58px}}
+
+#cameraRow{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:13px;margin-top:5px}
+#cameraRow>div{min-width:0;display:flex;gap:9px;align-items:baseline}
+#cameraRow small{font-size:12px;letter-spacing:.7px;color:var(--muted);white-space:nowrap}
+#cameraName{white-space:pre-wrap;overflow-wrap:anywhere}
+#copyCamera{flex:none;gap:5px;color:var(--pine);padding:6px 0}
+#copyCamera .ic{width:15px;height:15px}
+.seg{flex:none}
+.seg button{white-space:nowrap}
+#pairTitle{overflow-wrap:break-word}
+@media(max-width:650px){
+ #cameraRow{font-size:12px;margin-top:12px}
+ #cameraRow>div,#cameraName{display:block}
+ #compareBar{flex-wrap:wrap}
+ #pairTitle{max-width:none;white-space:nowrap}
+ .seg button{padding-inline:9px}
+}
+@media(max-width:470px){
+ #pairTitle{display:none}
+ #compareBar .seg{display:grid;grid-template-columns:1fr 1fr 1fr;width:100%;max-width:100%}
+ #compareBar .seg button{padding-inline:4px}
+ #modes button{min-height:34px}
+}</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0">
+<symbol id="l" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="r" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10Q20 15 12 22 4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="9"/><ellipse cx="12" cy="12" rx="4.5" ry="9"/><path d="M2 12h20"/></symbol>
+<symbol id="pair" viewBox="0 0 24 24"><path d="M9 4H2v16h7M15 4h7v16h-7M12 2v20"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="1.7"/><path d="M15 5V3H3v12h2"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 3H3v6M15 3h6v6M9 21H3v-6M15 21h6v-6"/></symbol>
+<symbol id="reduce" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="fit" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM8 12h8m-4-4v8"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6m0-10v.3" stroke-width="2.2"/></symbol>
+</svg>
+<header><div class="bar">
+<a class="mast" href="#tour/gateS" title="回到南门">
+<svg class="mark" aria-hidden="true" viewBox="0 0 48 44">
+<path d="M2 40H46M5 36V12L24 3 43 12V36M5 13H43M10 36V20a4 4 0 0 1 8 0v16m3 0V21a3 3 0 0 1 6 0v15m3 0V20a4 4 0 0 1 8 0v16M2 9 24 0l22 9"/>
+</svg>
+<span><small>桂林理工大学南宁分校</small><strong>空港校区<span class="divide">／</span>建筑图册</strong></span></a>
+<nav aria-label="查看方式">
+<button data-mode="tour">校园漫览</button>
+<button data-mode="look" id="panoMode">360° 环视</button>
+<button data-mode="model">单体对照</button>
+<button data-mode="map">总平面</button>
+</nav>
+<button id="about" title="图册说明" aria-label="图册说明"><svg class="ic"><use href="#info"/></svg><span>图册说明</span></button>
+</div></header>
+<main>
+<section aria-label="影像查看器" id="focus">
+<div class="heading">
+<div><div id="index"></div><h1 id="title"></h1></div>
+<div class="step">
+<span id="count"></span>
+<button id="prev" class="square" aria-label="上一项" title="上一项（←）"><svg class="ic"><use href="#l"/></svg></button>
+<button id="next" class="square" aria-label="下一项" title="下一项（→）"><svg class="ic"><use href="#r"/></svg></button>
+</div>
+</div>
+<div id="frame">
+<div id="view">
+<div id="surface">
+<img draggable="false" id="after" alt="">
+<img draggable="false" id="before" alt="" hidden>
+<div id="pins" hidden></div>
+<div id="station" role="img" hidden>
+<svg viewBox="0 0 72 72" aria-hidden="true"><path fill="#eea951" fill-opacity=".45" d="M36 36L18 10Q36 -2 54 10Z"/><path d="M36 9L42 25L36 22L30 25Z" stroke="white" stroke-width="1.7" fill="#bc4c1d"/><circle fill="#e8662c" stroke="white" stroke-width="2.6" cx="36" cy="36" r="6"/></svg></div>
+</div>
+<div id="room" aria-label="拖动画面环视，W、A、S、D 键可转动视角" role="img" hidden><div id="cube"></div></div>
+<div id="bearing" hidden>
+<svg viewBox="0 0 18 22" id="needle" aria-hidden="true"><path fill="white" d="M9 0 16 19 9 15Z"/><path fill="#70c4ac" d="M9 0 9 15 2 19Z"/></svg><span id="azimuth"></span></div>
+<div id="lookHelp" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M9 5l3-3 3 3m-6 14 3 3 3-3M2 12h20m-17-3-3 3 3 3m14-6 3 3-3 3"/></svg>拖动环视</div>
+<div id="scrub" hidden>
+<span class="tag left">原版</span><span class="tag right">精修版</span>
+<div id="line"><b><svg class="ic"><use href="#l"/></svg><svg class="ic"><use href="#r"/></svg></b></div>
+<input id="range" type="range" min="0" max="100" step="1" value="46" aria-label="原版所占比例">
+</div>
+<div id="compass" hidden><span>北</span><svg viewBox="0 0 20 29"><path fill="#fff" d="M10 1v20l-8 6Z"/><path fill="#95bcb0" d="M10 1v20l8 6Z"/></svg></div>
+<span id="scale" hidden>100 米</span>
+<div id="tools">
+<button id="zoomOut" aria-label="缩小" title="缩小"><svg class="ic"><use href="#minus"/></svg></button>
+<button id="zoomHome" aria-label="恢复全图" title="恢复全图"><svg class="ic"><use href="#fit"/></svg></button>
+<button id="zoomIn" aria-label="放大" title="放大"><svg class="ic"><use href="#plus"/></svg></button>
+<button id="large" aria-label="大图查看" title="大图查看"><svg class="ic"><use href="#expand"/></svg></button>
+</div>
+<div id="wait" hidden>图像加载中</div>
+<div id="fail" hidden>无法加载图像，请检查图册旁的“预览”文件夹。</div>
+</div>
+<div id="compareBar" hidden>
+<div class="seg" aria-label="控制对照">
+<button data-mix="100">原版</button><button data-mix="50">滑动对照</button><button data-mix="0">精修版</button>
+</div><span id="pairTitle"></span>
+</div>
+<div id="gateControl" hidden>
+<button type="button" id="extend" aria-label="展开关闭西侧门">关闭</button>
+<input type="range" id="opening" min="0" max="20" value="20" step="1" aria-label="西侧伸缩门开启量">
+<button type="button" id="park" aria-label="收起西侧门">收起</button>
+<output for="opening" id="gateReadout"></output>
+</div>
+<div id="attributes" hidden><span id="sceneTitle"></span><button id="close" aria-label="关闭大图"><svg class="ic"><use href="#cross"/></svg></button></div>
+</div>
+<div id="modes" hidden></div>
+<div class="annotation">
+<div class="intro">
+<div class="captionHead"><div id="where"></div>
+<button type="button" id="twilight" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17h20M6 20h12M5.8 14a6.2 6.2 0 0 1 12.4 0M12 3v2M3.6 6.4l1.6 1.7M20.4 6.4l-1.6 1.7M2 12l1.2.2M22 12l-1.2.2"/></svg><span>黄昏对照</span></button>
+<button type="button" id="basis" aria-haspopup="dialog" aria-controls="sources" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C9.4 4.7 6 4.5 2 5.7v13c4-1.3 7-1.3 10 .5 3-1.8 6-1.8 10-.5v-13c-4-1.2-7.4-1-10 .8Zm0 0v12"/></svg>实景依据</button></div>
+<p id="note"></p>
+</div>
+<div id="jump"></div>
+</div>
+<div id="stats"></div>
+<div id="asset">
+<div><small id="fileLabel">模型文件</small><span id="filename"></span></div>
+<button id="copyPath"><svg class="ic"><use href="#copy"/></svg>复制文件名</button>
+</div>
+<div id="cameraRow" hidden>
+<div><small id="cameraLabel">场景相机</small><span id="cameraName"></span></div>
+<button id="copyCamera" title="复制 Blender 相机名称"><svg class="ic"><use href="#copy"/></svg>复制机位</button>
+</div>
+<p class="fineprint">画面由 Blender Cycles 渲染。部分隐蔽构造和室内布置根据已有照片及建筑尺度推测。</p>
+</section>
+<aside>
+<div id="railhead">
+<div><h2 id="listTitle"></h2><span id="size"></span></div>
+<label id="searchbox"><svg class="ic"><use href="#search"/></svg><input id="query" value="" placeholder="搜索名称或编号" type="search" autocomplete="off" aria-label="搜索名称或编号"></label>
+<div id="filter" aria-label="筛选建筑"></div>
+</div>
+<div id="list"></div>
+</aside>
+</main>
+<dialog id="sources" aria-labelledby="basisTitle">
+<div class="heading"><div><small>空港校区　/　实景依据</small><h2 id="basisTitle"></h2></div>
+<button type="button" class="square" id="dismissSources" aria-label="关闭实景依据" autofocus><svg class="ic"><use href="#cross"/></svg></button></div>
+<h3>可以核对的部分</h3><p id="evidence"></p>
+<h3>按现场条件推定的部分</h3><p id="assumed"></p>
+<div id="originals"></div>
+<p class="sourceNote">以上说明可离线阅读。点击链接将在新标签页打开线上资料。</p>
+</dialog>
+<dialog id="guide">
+<div class="heading"><h2>空港校区图册 · 1.2</h2><button class="square" id="dismiss" aria-label="关闭说明"><svg class="ic"><use href="#cross"/></svg></button></div>
+<h3>查看模型</h3>
+<p>校园漫览展示建筑放回原场地后的效果。总平面上方为北，点选编号可定位建筑，双击编号进入单体对照。选择“定位机位”可查看相机在校园中的位置和拍摄方向。</p>
+<p>每栋建筑有全景和局部两组同机位对照。拖动分界线，或点下方按钮单独查看原版、精修版。其他机位显示精修版。在南门单体中选择“伸缩门”，可拖动滑块预览西侧门开合。</p>
+<p>在“体育馆换场”和“实训桌收屏”中，滑动分界线能在同一角度比较两种布置。单体文件内可通过自定义属性切换。</p>
+<p>在图注旁点击“实景依据”，查看当前地点的参照照片来源和推定范围。影集里可按说明中的建筑或景观名称查找原图。</p>
+<p>在校园漫览中搜索“黄昏”，选择任一结果，点击图注旁的“黄昏对照”。可拖动中线，或点“黄昏”和“日景”单独查看。对应相机的两种布光能在合览的空港面板中切换。</p>
+<h3>360° 环视</h3>
+<p>选定地点后，拖动或轻扫画面转向。W、A、S、D 键分别对应上、左、下、右。按 0 回到初始方向。左上角显示当前朝向，图中箭头指北。环视可用双指缩放，大图模式下也可用滚轮。</p>
+<p>六个方向均由同一位置的三维模型渲染。视点高为相机距正下方模型表面的距离。选“同机位照片”可切回合览的构图。</p>
+<h3>放大观察</h3>
+<p>用 ＋、－ 调整倍率，放大后拖动画面。手机上打开大图后，可用双指缩放。双击图像可在放大与全图之间切换。方向键 ← → 翻页，Esc 退出大图。</p>
+<h3>在 Blender 中打开</h3>
+<p>复制模型文件名，在 Blender 5.2.6 LTS 中打开文件，按 F12 渲染。点击“复制机位”，可在场景属性里按名称选择相机。室内视图可按图下注明的数值调整色彩管理中的曝光。</p>
+<p>选用随附的“校园机位.py”面板可在三维视图中搜索机位并同步曝光。安装方式见使用说明。合览近处的屋瓦在 F12 渲染时自动启用。教室、阅览室、食堂、部分寝室和实训室含实体家具。未建室内的窗后用材质模拟纵深。部分构造、房间布置与植物位置为推定，图册不作现场测绘依据。</p>
+<p>校外街景可在合览中单独隐藏。道路数据 © OpenStreetMap contributors，许可与现场参照见使用说明。</p>
+<a href="guide.html" target="_blank" rel="noopener">打开使用说明 ↗</a> <a href="https://github.com/Salamancatuko/glutnn-campus-blender/releases/tag/v1.2" target="_blank" rel="noopener">模型与离线图册下载 ↗</a>
+</dialog>
+<dialog id="copyDialog"><h2 id="copyTitle">复制模型文件名</h2><p>选择下方文件名并复制，然后在 Blender 中打开。</p><textarea id="filepath" rows="4" readonly></textarea><button class="action" id="copyDismiss">完成</button></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="application/json" id="contents">{"study":false,"compact":true,"jpegs":["dusk_gateS","dusk_overview","site_gateS","site_lake","site_mottoWall","site_overview"],"dusk":{"gateS":0.48,"axisEye":0.85,"magicCube":1.4,"lake":1.28,"libNE":1.72,"pondFoot":1.66,"CanteenA":1.13,"collegeGate":1.14,"studyRoom":3.12,"overview":1.81,"campusRoad":1.28,"lanes":1.55},"evidence":{"links":{"map":["分校 · 空港校区地图","https://nnfx.glut.edu.cn/info/1033/15097.htm"],"gallery":["学校 · 空港校区影集","https://glut.edu.cn/info/1149/21277.htm"],"new":["分校 · 希望之瞳、慧智园与飞梦湖","https://nnfx.glut.edu.cn/fxgaikuang/xyfg.htm"],"campus":["分校 · 正门、教学区和露天球场","https://nnfx.glut.edu.cn/fxgaikuang/xyfg/6.htm"],"classic":["分校 · 图书馆、教学楼与笃行楼","https://nnfx.glut.edu.cn/fxgaikuang/xyfg/5.htm"],"forest":["分校 · 教学楼题字、湖岸与飞梦亭","https://nnfx.glut.edu.cn/fxgaikuang/xyfg/4.htm"],"eye":["分校 · 《智慧之瞳》雕塑侧面","https://nnfx.glut.edu.cn/fxgaikuang/xyfg/2.htm"],"b3":["分校 · 智慧魔方两面照片","https://nnfx.glut.edu.cn/fxgaikuang/xyfg/3.htm"],"lian":["分校 · 廉政文化长廊","https://nnfx.glut.edu.cn/jjjc/info/1021/1637.htm"],"opened":["分校 · 空港校区新图书馆开放","https://nnfx.glut.edu.cn/info/1024/7076.htm"],"book":["分校 · 行知书苑揭牌","https://nnfx.glut.edu.cn/bgs/info/1045/1140.htm"],"reading":["广西科学技术出版社 · 行知书苑活动报道","https://www.sohu.com/a/790725773_121123526"],"ac":["分校 · 空港教学楼施工通知","https://nnfx.glut.edu.cn/info/1027/15375.htm"],"lect6_":["经管学院 · 空港校区 1501 公开课","https://nnfx.glut.edu.cn/jg/info/1132/5425.htm"],"foods":["分校 · 空港校区食堂检查照片","https://nnfx.glut.edu.cn/info/1024/14383.htm"],"econ1":["分校 · 数智商学院揭牌","https://nnfx.glut.edu.cn/info/1024/5024.htm"],"trade":["经管学院 · 电商运营实训室","https://nnfx.glut.edu.cn/jg/info/1096/1079.htm"],"qg1":["学校 · 空港校区设施调研","https://www.glut.edu.cn/info/1073/32308.htm"],"med2_":["后勤管理部 · 空港校区现场检查","https://nnfx.glut.edu.cn/hqglb/info/1073/1649.htm"],"tennis":["体育教学部 · 空港校区网球场交流活动","https://nnfx.glut.edu.cn/ty/info/1012/1295.htm"],"dorm":["学校 · 空港校区 9 号学生宿舍建设资料","https://www.glut.edu.cn/info/1074/3617.htm"],"gym":["分校 · 空港校区教职工羽毛球赛","https://nnfx.glut.edu.cn/info/1029/14484.htm"],"run":["分校 · 第 34 届田径运动会","https://nnfx.glut.edu.cn/info/1024/15072.htm"],"flag":["土木与测绘工程学院 · 空港田径场升旗仪式","https://nnfx.glut.edu.cn/tm/info/1120/5303.htm"],"edge2_":["分校 · 空港校区建设指挥部会议室","https://nnfx.glut.edu.cn/info/1024/6526.htm"],"osm":["OpenStreetMap 贡献者 · 路网许可","https://www.openstreetmap.org/copyright"]},"notes":{"all":{"title":"校园总图","basis":"对照分校空港校区地图和航拍，核对南门、运动场、教学区、图书馆和飞梦湖的相对位置。31 个单体沿用原校园工程的坐标。","limits":"航拍拍摄时间不同。山体、场地标高和内部路网以原模型为准，林木疏密、车辆和校外楼宇按视野补足。","refs":["map","gallery","campus"]},"gate":{"title":"南门与校名石","basis":"分校影集中的学校正门可见双侧门房、红柱、浅色挑檐、校名石与花池。以校门全景核对树池和两侧通道。","limits":"石刻深度、伸缩门内部构件、埋地灯和门房家具按可用空间推定。滑块对应模型开度。","refs":["campus","gallery"]},"axis":{"title":"南门中轴","basis":"分校的正面照题为“希望之瞳”，另一页侧面照题为“《智慧之瞳》雕塑”。按红环、金球和后方教学楼的位置判断为同一处。迎宾牌、五头灯和石栏按正面照及南门照片布置。","limits":"金属板厚、灯座构造、文字厚度与绿篱间距按照片比例推定。","refs":["new","eye","campus"]},"garden":{"title":"慧智园与智慧魔方","basis":"慧智园远景确定圆形广场的位置。两张智慧魔方照片可交叉核对蓝色框架、金色边框、装饰圆盘和雕塑的倾角。","limits":"中心骨架、台基分缝与花坛种植按场地尺度补全。","refs":["b3","new","forest"]},"gallery":{"title":"廉韵亭和廊架","basis":"用廉政文化长廊的照片辨认木构轮廓、题匾、展板的红框和密度，再对照慧智园照片确定它与雕塑的关系。","limits":"坐凳连接做法和展板背面按常见做法推定。部分版面配图来自本次模型渲染。","refs":["lian","forest"]},"teach":{"title":"一至八栋教学楼","basis":"从东西两侧核对上善楼、践行楼、玉成楼和物华楼的楼名与外廊位置。校训的错列、双语题字的分行及颜色参照分校教学楼照片。","limits":"题字照片未标栋号。依行政楼、图书馆与走廊方向，推定两处红字在践行楼东端。小字字形、固定点、被遮挡的窗洞和室内布置为估算。","refs":["campus","classic","forest","ac"]},"class":{"title":"教室与教学楼外廊","basis":"分校公开课报道明确写明在空港校区 1501 教室。照片可见联排课桌、前方投影、顶扇、条灯和窗侧采光。","limits":"参考同校教室的布置方式，各间的排数、桌距、讲台位置和门窗状态按模型净空调整。","refs":["lect6_","classic"]},"library":{"title":"图书馆立面与前庭","basis":"分校“图书馆正面”可见弧形转角、灰石拱廊、红色窗间饰面及题字石。红字按可辨笔画描摹，另用图书馆远景核对屋面和坡地。","limits":"题字石沿用原工程朝向。凿刻深度、外窗开合、帘布状态、铺砖与小灌木按照片比例和使用方式推定。","refs":["classic","opened"]},"reading":{"title":"图书馆内部","basis":"空港新馆开放报道展示了钢书架、新书陈列、自助借还机和明亮的走道。开放区采用与照片相近的设备组合。","limits":"书目、书本数量、座位和书架间距是模型配置。自助机界面、室内分区与实际楼层未经测量。","refs":["opened","classic"]},"office":{"title":"行政楼","basis":"分校行政楼照片及教学区航拍用于核对入口柱廊、塔楼、屋面轮廓和周围教学楼的位置。","limits":"窗洞深度、柱脚、挑檐托块和背立面随原建筑尺度推定。","refs":["classic","campus"]},"north":{"title":"图书馆北侧水塘","basis":"以图书馆远景和原场地的坡地、水面、步道核对位置。摄影点位于图书馆北面，与笃行楼前的飞梦湖分开。","limits":"水位采用原工程标高。压顶石、浮叶、花朵、岸边湿痕和种植均为场景设定。","refs":["classic","map"]},"grove":{"title":"行知书苑","basis":"分校揭牌消息与出版社的活动报道都明确指向空港校区行知书苑。以项目全景为基础还原开卷形景石和林间步道。","limits":"弧形铺装的分缝、树冠分布和花池边缘按场地高差推定。","refs":["book","reading"]},"pavilion":{"title":"飞梦亭","basis":"分校飞梦亭和湖岸照片可辨认柱子颜色、檐角、匾额、楹联和亭旁大树。位置沿用原有湖边地形。","limits":"屋面收边、榕树板根、气根和竹丛按近景比例推定。","refs":["forest","new"]},"lake":{"title":"飞梦湖","basis":"用飞梦湖与实训楼同框的照片核对湖岸植被、岛屿遮挡、笃行楼轮廓和水面倒影。","limits":"水禽的种类、数量、位置和游动产生的尾波是场景设定。远山保留原有轮廓。","refs":["forest","new"]},"west":{"title":"笃行楼与实训西区","basis":"对照分校标注为笃行楼的航拍与临湖照片，核对中庭、弧形平台、低坡塔顶、拱窗和红瓦屋顶的层次。","limits":"根据高差布置三跑楼梯、扶手和两处平台。玻璃连廊与门厅的遮挡区域按开间推定。","refs":["classic","new","forest"]},"east":{"title":"实训东区","basis":"实训楼群照片与原有全景提供两翼位置、转角外廊和拱门轮廓。东院按原工程位置建模。","limits":"门厅内部、机房所在楼层、桌位、设备和线缆按建筑净空与同校教学空间推定。","refs":["new","classic"]},"meal":{"title":"食堂","basis":"空港校区食堂检查报道能看到格栅吊顶、条灯和取餐窗口。楼体依据项目全景和校园平面，保留两侧通学路。","limits":"餐桌、排队区、菜单招牌、后场隔间及设备数量按可用空间配置，用于示意。","refs":["foods","med2_","map"]},"trade":{"title":"商学院与实训室","basis":"空港校区揭牌照片展示了蓝色门架和通道。学院的电商运营实训室资料用于核对教学用途和桌面设备。","limits":"分组桌排布、屏幕翻转机构、货架数量和具体房间位置为推定，屏幕信息为示意。","refs":["econ1","trade"]},"staff":{"title":"青工楼","basis":"学校调研记录将青工楼列为空港校区设施。按原总图和全景区分一号与二号楼，核对阳台、山墙和坡屋面。","limits":"外机托架、晾晒杆、屋顶集热装置和背面的管道走向按建筑尺度补全。","refs":["map","qg1"]},"clinic":{"title":"校医室","basis":"后勤管理部的空港校区现场检查记录提及医务室。楼体位置、门廊和入口依据项目已有资料。","limits":"候诊区、屏风、台面和走廊按门窗和通行空间推定，房间用途与实际布局未经核实。","refs":["med2_","map"]},"jun":{"title":"俊逸园","basis":"以宿舍楼群照片及项目全景核对凸窗、浅色外墙、阳台和外机排布。以原模型区分临路一侧和内院。","limits":"窗扇状态、外机托架、晾晒物与通风孔按开间协调，未逐户复建。","refs":["campus","new"]},"ride":{"title":"俊逸园东侧停车带","basis":"按原工程的东侧步道、宿舍位置和校园全景确定车位带与树池的关系，车身颜色参考项目中的校园单车。","limits":"每辆车按局部坡度落地。停放数量、朝向、车位线和配件细节均为场景设定。","refs":["map","campus"]},"yi":{"title":"逸群园","basis":"分校宿舍楼群照片中可见双语题字山墙、红瓦连廊和外机带。按原工程全景区分临路立面与内院。","limits":"跨院钢桥、桥端栏杆和步道连接件按现有楼层高差调整。部分遮挡处做法为推定。","refs":["classic","new"]},"xiu":{"title":"秀雅园","basis":"用原校园全景和宿舍组团照片核对三翼屋面、连接跨、凸窗与角楼。后勤管理部的检查记录确认秀雅园位于空港校区。","limits":"各翼之间的连廊做法、落水管和部分窗型按可见区域延伸。六床寝室只作单间示例，位置为推定。","refs":["med2_","new","campus"]},"courtDorm":{"title":"球场边的轩宇楼与玉临楼","basis":"户外篮球场与宿舍楼群的同框照片用于核对建筑朝向、立面节奏及楼前高差。楼栋编号沿用项目清单。","limits":"错层屋面、通风构件、窗框厚度与外廊接缝按原模型开间和周边尺度推定。","refs":["campus","new"]},"nine":{"title":"九栋学生公寓","basis":"学校 2019 年的项目资料明确为空港校区 9 号学生宿舍，建设层数为六层。沿用原校园工程中的公寓位置。","limits":"北侧主体六层，南侧临路翼五层。资料未给出竣工剖面，前后翼高差、背立面和檐口为推定。","refs":["dorm","map"]},"boya":{"title":"博雅楼","basis":"依照分校宿舍照片与项目全景核对楼体比例、凸窗和连廊。寝室参考校园全景中的砖纹贴面和钢架床。","limits":"连廊端部、房间所在楼层以及床梯、储物柜位置按现有开间补全。六床配置用于展示空间尺度。","refs":["classic","new"]},"gym":{"title":"体育馆","basis":"体育馆外立面参照分校影集，活动照片明确在空港校区体育馆拍摄，可核对屋架、采光窗、木色墙面和羽毛球场。","limits":"灯光、舞台设备、器材节点及两种布场均为模型设定。切换场地时，篮架、球网和线位随之变化。","refs":["classic","gym"]},"westStand":{"title":"西看台与主席台","basis":"按运动会和空港升旗仪式照片核对西看台、升旗台、主席台和田径场的相对位置、铺装色带及通道。","limits":"阶台分缝、扩声设备、檐下支撑和灯具连接件按尺寸补全，屏幕内容为示意。","refs":["run","flag"]},"arc":{"title":"北弯道与弧形看台","basis":"校园鸟瞰与运动会照片用于核对看台随北侧弯道展开的位置。蓝色座面、通道与树列以原工程全景为参照。","limits":"分缝宽度、防滑条、排水痕和局部接坡按地形推定。","refs":["campus","run"]},"track":{"title":"田径场","basis":"分校运动会及空港校区升旗资料用于核对场地朝向、看台与草坪关系。跑道和球门在原工程位置细化。","limits":"八条跑道和草坪条纹按场地尺寸复原。门网下垂、标线宽度、看台铺面和器材是视觉推定。","refs":["run","flag"]},"ball":{"title":"露天篮球与排球场","basis":"户外篮球场及宿舍楼群照片与原有全景可见球架、宿舍和场地的对应关系。排球场位置沿用原总图。","limits":"球网编织、护套、固定底板和灯杆检修构件按常见器材的比例推定。","refs":["campus","map"]},"tennis":{"title":"北侧网球场","basis":"体育教学部记录了空港校区网球场的交流活动。场内照片可辨蓝色球区、绿色外围与网带，四片球场沿用原布局。","limits":"绞盘、网柱、灯位、双扇门及坡地台阶按现场高差与器材尺度补建，未逐项测量。","refs":["tennis","map"]},"command":{"title":"建设指挥部","basis":"空港校区建设指挥部的会议照片展示了长桌、座椅和墙上总图。楼体、门厅和道路关系沿用原工程。","limits":"会议室位置和座位数按净空推定。墙面展示图为模型示意，楼前平台与楼梯按场地高程衔接。","refs":["edge2_","map"]},"city":{"title":"南侧空港大道","basis":"沿用项目中的道路资料、全景和正射底图，参照校园鸟瞰核对校门方向和街区轮廓。道路数据 © OpenStreetMap 贡献者，按 ODbL 许可提供。","limits":"54 栋校外背景建筑的立面和高度、车辆、停车场和树木均为近似布置。可在合览中独立关闭校外街景集合。","refs":["campus","osm"]}},"models":{"B01":"gate","A01":"teach","A02":"teach","A03":"teach","A04":"teach","A05":"teach","A06":"teach","A07":"teach","A08":"teach","B02a":"library","B02b":"office","B03":"west","B04":"east","C01":"meal","C02":"trade","C03":"staff","C04":"staff","C04b":"clinic","C05":"jun","C07":"yi","C09":"xiu","C10":"xiu","C11":"xiu","C12":"courtDorm","C13":"courtDorm","C14":"nine","C15":"boya","D01":"gym","D02":"westStand","D03":"arc","D04":"command"},"sites":{"siteplan":"all","overview":"all","axisSign":"axis","axisEye":"axis","axisHeart":"axis","axisLight":"axis","huizhi":"garden","magicCube":"garden","galleryGate":"gallery","galleryWood":"gallery","classroom":"class","roomDoor":"class","passLook":"class","passEnd":"class","libStone":"library","stoneInk":"library","libVent":"library","libraryReturn":"reading","studyRoom":"reading","stackAisle":"reading","pondSlope":"north","pondPlan":"north","pondFoot":"north","pondPad":"north","readingGrove":"grove","feimengHall":"pavilion","feimengTablet":"pavilion","lakeBirds":"lake","lake":"lake","lakeHill":"lake","mealApproach":"meal","bikeAisle":"ride","bikeStand":"ride","oval":"track","goal":"track","turf":"track","lanes":"track","courts":"ball","hoop":"ball","bleachers":"ball","vTerrace":"ball","volleyC":"ball","tenHigh":"tennis","downStair":"tennis","fromGate":"tennis","tenServe":"tennis","netpost":"tennis","campusRoad":"city","gateS":"gate","gateAcross":"gate","stoneS":"gate","gateWindow":"gate","axisWide":"teach","A07_door":"teach","A07_sign":"teach","eastWing":"teach","teaClose":"teach","stairOut":"teach","ridgeClose":"teach","A08_door":"teach","mottoWall":"teach","bilingualWall":"teach","A05_approach":"teach","A06_door":"teach","blueRow":"teach","A04_door":"teach","A03_door":"teach","A02_door":"teach","A01_door":"teach","A01_rear":"teach","adminSteps":"office","sunroof":"office","libNE":"library","libDoor":"library","trainingWide":"west","B03_court":"west","windowLight":"west","corridorView":"west","B03_west":"west","lakeStair":"west","eastAtrium":"east","B04_lantern":"east","eastLab":"east","CanteenA":"meal","CanteenB":"meal","hallRoof":"meal","hallView":"meal","lunch":"meal","dinner":"meal","BizWalk":"trade","collegeGate":"trade","collegeLab":"trade","collegeLogistics":"trade","AC_detail":"staff","C03_top":"staff","roofAcross":"staff","C04_entry":"staff","C04b_side":"clinic","nurse":"clinic","C05_stairs":"jun","balconyEast":"jun","C05_outer":"jun","C07_south":"yi","C07_turn":"yi","coveredWalk":"yi","coveredBridge":"yi","dormCourt":"xiu","roomXiuya":"xiu","C10_entry":"xiu","bridgeXiuya":"xiu","drainEast":"xiu","C11_bay":"xiu","miterJoint":"courtDorm","C12_bay":"courtDorm","C13_port":"courtDorm","C14_bay":"nine","linkBoya":"boya","hallBoya":"boya","roomBoya":"boya","boya":"boya","gymRoad2":"gym","indoor":"gym","mezzanine":"gym","pressFoot":"westStand","pressStage":"westStand","pressField":"westStand","arcPath":"arc","D04_wide":"command","D04_front":"command","meeting":"command"},"detail":{"A07_seat":"class","A07_desk":"class","A07_corridor":"class","A07_pass":"class","B02a_inner":"reading","B02a_study":"reading","B02a_kiosk":"reading","B02a_stacks":"reading","B02a_shelf":"reading"},"aliases":{"axisEye":["智慧之瞳"]}},"zones":{"A":"教学楼","B":"公共建筑","C":"生活与教学","D":"体育与配套"},"models":[{"k":"B01","name":"南门","group":"公共建筑","official_name":"南门","note":"校名石的六个金字按分校简章字形凹刻。沿树池看向门房，可看到嵌入式投光灯、限速牌和伸缩门的交叉杆。","pos":[66.5888,85.5993],"file":"B01_SouthGate_南门.blend","stats":[["凹刻校名","6","字"],["花池灯","4","盏"],["门轴","64","个"]],"size":9.6,"cameras":10,"feature":"straight","dims":[82.8,27.7,9.2],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"校名石","key":"straight","cam":"P11 · 03  校名石","ev":0.32},{"name":"门房与花池","key":"east","cam":"P11 · 04  门房与花池","ev":0.32},{"name":"访客登记牌","key":"reg","cam":"P11 · 05  访客登记牌","ev":0.32},{"name":"伸缩门","key":"gate","cam":"P11 · 06  伸缩门","ev":0.32},{"name":"塔楼","key":"west","cam":"P11 · 07  塔楼","ev":0.32},{"name":"值班室","key":"counter","cam":"P11 · 08  值班室","ev":1.51},{"name":"混凝土路面","key":"apron","cam":"P11 · 09  混凝土路面","ev":0.32},{"name":"石刻与花坛投光灯","key":"engraved","cam":"P12 · 10  石刻与花坛投光灯","ev":0.473}]},{"k":"A07","name":"上善楼 · 1栋教学楼","group":"教学楼","official_name":"1栋教学楼_上善楼","note":"白色推拉窗分出上部气窗，外墙腰线沿教室连续转折。进入走廊可以看到按教室照片推定的联排座位和讲台。","pos":[60.6247,75.8916],"file":"A07_Shangshan_1栋教学楼_上善楼.blend","stats":[["教室","20","间"],["座位","1,200","个"],["梯间开口","10","处"]],"size":9.3,"cameras":12,"feature":"door","dims":[75.6,24.3,26.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"南门厅","key":"door","cam":"P11 · 03  南门厅","ev":0.32},{"name":"上层连廊","key":"return","cam":"P11 · 04  上层连廊","ev":0.32},{"name":"楼梯间外窗","key":"core","cam":"P11 · 05  楼梯间外窗","ev":0.32},{"name":"梯间平台","key":"inside3","cam":"P11 · 06  梯间平台","ev":2.11},{"name":"通廊","key":"pass","cam":"P11 · 07  通廊","ev":0.834},{"name":"教室窗扇","key":"row","cam":"P11 · 08  教室窗扇","ev":0.32},{"name":"楼号与侧墙","key":"sign","cam":"P11 · 09  楼号与侧墙","ev":0.32},{"name":"教室后排望向讲台","key":"seat","cam":"P12 · 10  教室后排望向讲台","ev":3.446},{"name":"讲台望向联排座椅","key":"desk","cam":"P12 · 11  讲台望向联排座椅","ev":3.27},{"name":"走廊与教室门","key":"corridor","cam":"P12 · 12  走廊与教室门","ev":3.08}]},{"k":"A08","name":"践行楼 · 2栋教学楼","group":"教学楼","official_name":"2栋教学楼_践行楼","note":"西端核对楼名，东端近看错列的校训和壮汉双语题字。红字的位置根据分校照片背景推定。","pos":[61.0885,67.9757],"file":"A08_Zhixing_2栋教学楼_践行楼.blend","stats":[["教室","20","间"],["座位","1,200","个"],["梯间开口","10","处"]],"size":9.8,"cameras":7,"feature":"lane","dims":[71.6,24.2,26.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"教室外墙","key":"lane","cam":"P11 · 03  教室外墙","ev":0.32},{"name":"雨棚与通廊","key":"door","cam":"P11 · 04  雨棚与通廊","ev":0.32},{"name":"玻璃门","key":"entry","cam":"P11 · 05  玻璃门","ev":0.32},{"name":"错列校训与外廊","key":"motto","cam":"P12 · 06  错列校训与外廊","ev":0.46},{"name":"壮汉双语题字","key":"bilingual","cam":"P12 · 07  壮汉双语题字","ev":0.386}]},{"k":"A05","name":"藏修楼 · 3栋教学楼","group":"教学楼","official_name":"3栋教学楼_藏修楼","note":"沿扶手走上外梯，二层入口接到教室外廊。雨棚支座与标牌包边各有厚度，窗后能看见吊扇和桌椅。","pos":[53.018,75.5617],"file":"A05_Yunde_3栋教学楼_藏修楼.blend","stats":[["教室","20","间"],["座位","1,200","个"],["梯间开口","10","处"]],"size":9.9,"cameras":6,"feature":"approach","dims":[75.6,24.3,26.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"系牌与雨棚","key":"approach","cam":"P11 · 03  系牌与雨棚","ev":0.32},{"name":"外廊栏杆","key":"turn","cam":"P11 · 04  外廊栏杆","ev":0.32},{"name":"入口阶梯","key":"door","cam":"P11 · 05  入口阶梯","ev":0.32},{"name":"梯口视角","key":"stair","cam":"P11 · 06  梯口视角","ev":0.32}]},{"k":"A06","name":"玉成楼 · 4栋教学楼","group":"教学楼","official_name":"4栋教学楼_玉成楼","note":"二层平台连接窗边走道，白框窗扇错开。教室随翼楼宽度调整桌椅排数，楼梯口留有转身的空间。","pos":[53.2499,67.7283],"file":"A06_Yucheng_4栋教学楼_玉成楼.blend","stats":[["教室","20","间"],["座位","1,440","个"],["梯间开口","10","处"]],"size":9.6,"cameras":7,"feature":"approach","dims":[76.6,24.3,26.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"二层入口","key":"approach","cam":"P11 · 03  二层入口","ev":0.32},{"name":"窗扇与设备","key":"window","cam":"P11 · 04  窗扇与设备","ev":0.32},{"name":"正立面与阶梯","key":"door","cam":"P11 · 05  正立面与阶梯","ev":0.32},{"name":"扶手衔接","key":"stair","cam":"P11 · 06  扶手衔接","ev":0.32},{"name":"南立面与气窗","key":"facade","cam":"P12 · 07  南立面与气窗","ev":0.32}]},{"k":"A04","name":"探源楼 · 5栋教学楼","group":"教学楼","official_name":"5栋教学楼_探源楼","note":"从室外梯走到二层平台，玻璃梯间的踏步与扶手沿平台转向。窗扇下方的浅色贴砖带延续到转角。","pos":[44.4361,75.067],"file":"A04_Tanyuan_5栋教学楼_探源楼.blend","stats":[["教室","20","间"],["座位","1,200","个"],["梯间开口","10","处"]],"size":9.6,"cameras":5,"feature":"door","dims":[87.6,25.6,26.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"室外梯与入口","key":"door","cam":"P11 · 03  室外梯与入口","ev":0.32},{"name":"玻璃梯间","key":"turn","cam":"P11 · 04  玻璃梯间","ev":0.32},{"name":"上梯视角","key":"stair","cam":"P11 · 05  上梯视角","ev":0.32}]},{"k":"A03","name":"物华楼 · 6栋教学楼","group":"教学楼","official_name":"6栋教学楼_物华楼","note":"主门的门牌、雨棚和玻璃分层制作。两翼窗洞后是教室，山墙端头保留开口与防护栏杆。","pos":[44.4361,67.2336],"file":"A03_Wuhua_6栋教学楼_物华楼.blend","stats":[["教室","20","间"],["座位","1,200","个"],["梯间开口","10","处"]],"size":9.5,"cameras":4,"feature":"door","dims":[87.6,25.6,26.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"入口与门牌","key":"door","cam":"P11 · 03  入口与门牌","ev":0.32},{"name":"楼名与端部阳台","key":"end","cam":"P11 · 04  楼名与端部阳台","ev":0.407}]},{"k":"A02","name":"景明楼 · 7栋教学楼","group":"教学楼","official_name":"7栋教学楼_景明楼","note":"从背面可以看见二层连廊穿过教学楼。教室的桌椅朝向讲台，梯间在各层留出入口。","pos":[45.4567,58.2652],"file":"A02_Chongming_7栋教学楼_景明楼.blend","stats":[["教室","20","间"],["座位","1,440","个"],["梯间开口","10","处"]],"size":9.5,"cameras":4,"feature":"rear","dims":[82.5,23.9,26.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"走廊与楼梯间","key":"rear","cam":"P11 · 03  走廊与楼梯间","ev":0.32},{"name":"主入口","key":"door","cam":"P11 · 04  主入口","ev":0.32}]},{"k":"A01","name":"启智楼 · 8栋教学楼","group":"教学楼","official_name":"8栋教学楼_启智楼","note":"门廊顺着建筑转折，钢架托住入口雨棚。两侧翼楼按较短的楼层布置教室，背廊栏杆在门口断开。","pos":[44.6813,51.2129],"file":"A01_Qizhi_8栋教学楼_启智楼.blend","stats":[["教室","16","间"],["座位","1,040","个"],["梯间开口","8","处"]],"size":10.0,"cameras":5,"feature":"door","dims":[94.6,35.5,23.2],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"正门与雨棚","key":"door","cam":"P11 · 03  正门与雨棚","ev":0.32},{"name":"背立面与外廊","key":"rear","cam":"P11 · 04  背立面与外廊","ev":0.32},{"name":"二层平台","key":"upper","cam":"P11 · 05  二层平台","ev":0.63}]},{"k":"B02a","name":"图书馆","group":"公共建筑","official_name":"图书馆","note":"拾级进入图书馆，可以看到自助借还机和成排书架。转角拱廊按照片复原，阅览区布局与藏书为场景示意。","pos":[56.308,52.6299],"file":"B02a_Library_图书馆.blend","stats":[["阅览座位","60","个"],["书架","6","组"],["书册","8,831","册"]],"size":14.0,"cameras":12,"feature":"lobby","dims":[82.8,58.2,36.1],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"馆名与入口","key":"lobby","cam":"P11 · 03  馆名与入口","ev":0.56},{"name":"阅览大厅","key":"inner","cam":"P11 · 04  阅览大厅","ev":1.19},{"name":"门廊","key":"door","cam":"P11 · 05  门廊","ev":0.32},{"name":"中央立面","key":"top","cam":"P11 · 06  中央立面","ev":0.32},{"name":"东侧门厅","key":"east","cam":"P11 · 07  东侧门厅","ev":0.75},{"name":"三层转角阳台与石拱","key":"loggia","cam":"P12 · 08  三层转角阳台与石拱","ev":0.33},{"name":"阅览区与书库","key":"study","cam":"P12 · 09  阅览区与书库","ev":2.868},{"name":"自助借还机","key":"kiosk","cam":"P12 · 10  自助借还机","ev":2.49},{"name":"阅览区书架通道","key":"stacks","cam":"P12 · 11  阅览区书架通道","ev":2.783},{"name":"新书推荐区","key":"shelf","cam":"P12 · 12  新书推荐区","ev":2.802}]},{"k":"B02b","name":"行政楼","group":"公共建筑","official_name":"行政楼","note":"正面五组窗洞有真实进深。沿柱廊抬头看，能看清塔楼竖窗、浅色砖垛和挑檐下的托块。","pos":[55.8905,59.6486],"file":"B02b_Admin_行政楼.blend","stats":[["塔楼竖窗","16","组"],["檐托","381","块"],["透光窗","25","组"]],"size":7.8,"cameras":9,"feature":"door","dims":[86.1,37.4,26.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"前庭与台阶","key":"door","cam":"P11 · 03  前庭与台阶","ev":0.32},{"name":"正门","key":"entry","cam":"P11 · 04  正门","ev":0.62},{"name":"绿篱与拱券","key":"hedge","cam":"P11 · 05  绿篱与拱券","ev":0.32},{"name":"草坪与勒脚","key":"lawn","cam":"P11 · 06  草坪与勒脚","ev":0.32},{"name":"门廊采光井","key":"lantern","cam":"P11 · 07  门廊采光井","ev":0.866},{"name":"采光罩与收边","key":"cover","cam":"P11 · 08  采光罩与收边","ev":0.32},{"name":"红砖窗垛与檐下挑托","key":"windows","cam":"P12 · 09  红砖窗垛与檐下挑托","ev":0.29}]},{"k":"B03","name":"实训大楼西区","group":"公共建筑","official_name":"实训大楼西区","note":"从飞梦湖方向看笃行楼，三跑楼梯串起两处弧形休息平台。两座低坡塔顶和拱窗上方的通风百叶按实景调整。","pos":[82.4772,66.5315],"file":"B03_Training_West_实训大楼西区.blend","stats":[["转梯","26","级"],["低坡塔顶","2","座"],["拱窗百叶","192","组"]],"size":16.5,"cameras":13,"feature":"west","dims":[82.5,133.5,27.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"西区楼名与廊道","key":"west","cam":"P11 · 03  西区楼名与廊道","ev":0.32},{"name":"中庭拱窗与门厅","key":"court","cam":"P11 · 04  中庭拱窗与门厅","ev":0.32},{"name":"北连廊","key":"link","cam":"P11 · 05  北连廊","ev":0.32},{"name":"中庭背面","key":"apse","cam":"P11 · 06  中庭背面","ev":0.32},{"name":"北廊内景","key":"cross","cam":"P11 · 07  北廊内景","ev":1.644},{"name":"拱门细部","key":"glazed","cam":"P11 · 08  拱门细部","ev":0.563},{"name":"挑空内景","key":"foyer","cam":"P11 · 09  挑空内景","ev":1.804},{"name":"转角回廊","key":"loggia","cam":"P11 · 10  转角回廊","ev":0.32},{"name":"拱廊入口","key":"entry","cam":"P11 · 11  拱廊入口","ev":0.32},{"name":"立面全高","key":"tower","cam":"P11 · 12  立面全高","ev":0.32},{"name":"临湖转梯与弧形平台","key":"staircase","cam":"P12 · 13  临湖转梯与弧形平台","ev":0.33}]},{"k":"B04","name":"实训大楼东区","group":"公共建筑","official_name":"实训大楼东区","note":"东院拱门内是两层高的门厅，转角沿内廊接到实训区。机房的桌位与设备按同校实景推定。","pos":[90.3552,66.6524],"file":"B04_Training_East_实训大楼东区.blend","stats":[["实训机位","48","个"],["拱廊门厅","1","处"],["拱窗百叶","118","组"]],"size":12.2,"cameras":11,"feature":"opening","dims":[95.9,75.5,27.7],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"转角平台","key":"opening","cam":"P11 · 03  转角平台","ev":0.441},{"name":"东区外廊","key":"lantern","cam":"P11 · 04  东区外廊","ev":0.32},{"name":"入口与坡道","key":"entry","cam":"P11 · 05  入口与坡道","ev":0.32},{"name":"雨棚与门庭","key":"gate","cam":"P11 · 06  雨棚与门庭","ev":0.32},{"name":"东院拱形门厅","key":"court","cam":"P12 · 07  东院拱形门厅","ev":1.116},{"name":"挑空门厅的内廊","key":"high","cam":"P12 · 08  挑空门厅的内廊","ev":3.17},{"name":"计算机实训室","key":"lab","cam":"P12 · 09  计算机实训室","ev":2.458},{"name":"双面工作站与讲台","key":"pc","cam":"P12 · 10  双面工作站与讲台","ev":2.485},{"name":"机房走廊与门窗","key":"pclane","cam":"P12 · 11  机房走廊与门窗","ev":2.039}]},{"k":"C01","name":"食堂","group":"生活与教学","official_name":"食堂","note":"食堂东翼上层外廊后退，白窗和设备沿廊布置。餐厅分上下两层，档口菜单与招牌为场景示意。","pos":[21.0436,57.5448],"file":"C01_Canteen_食堂.blend","stats":[["餐桌","154","张"],["下层档口","6","个"],["上层档口","8","个"]],"size":10.8,"cameras":16,"feature":"sky","dims":[63.2,89.0,20.6],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"天窗下的餐厅","key":"hall","cam":"P11 · 03  天窗下的餐厅","ev":3.029},{"name":"采光天窗","key":"sky","cam":"P11 · 04  采光天窗","ev":0.32},{"name":"东侧门厅","key":"east","cam":"P11 · 05  东侧门厅","ev":0.32},{"name":"正门","key":"south","cam":"P11 · 06  正门","ev":0.32},{"name":"设备与屋面","key":"roof","cam":"P11 · 07  设备与屋面","ev":0.32},{"name":"用餐区","key":"lunch","cam":"P11 · 08  用餐区","ev":2.79},{"name":"取餐窗口","key":"tray","cam":"P11 · 09  取餐窗口","ev":2.874},{"name":"一层用餐区","key":"lower","cam":"P11 · 10  一层用餐区","ev":3.034},{"name":"吊扇与玻璃顶","key":"fan","cam":"P11 · 11  吊扇与玻璃顶","ev":2.43},{"name":"天窗下仰视","key":"open","cam":"P11 · 12  天窗下仰视","ev":1.32},{"name":"东立面与顶层外廊","key":"service","cam":"P12 · 13  东立面与顶层外廊","ev":0.315},{"name":"格栅吊顶与取餐区","key":"stall","cam":"P12 · 14  格栅吊顶与取餐区","ev":2.13},{"name":"下层餐厅与排队走道","key":"canteen","cam":"P12 · 15  下层餐厅与排队走道","ev":2.496},{"name":"天窗下的风味档口","key":"noodle","cam":"P12 · 16  天窗下的风味档口","ev":2.594}]},{"k":"C02","name":"智慧商学院","group":"生活与教学","official_name":"智慧商学院","note":"蓝色门架后是露天通道和物流教学区。电商实训室的显示屏可以翻转收起，分组桌和房间所在位置为推定。","pos":[20.9158,72.4185],"file":"C02_BusinessCollege_智慧商学院.blend","stats":[["分组桌","10","组"],["翻转屏","50","台"],["包裹","296","件"]],"size":10.4,"cameras":12,"feature":"entry","dims":[66.5,65.1,16.3],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"主入口","key":"entry","cam":"P11 · 03  主入口","ev":0.32},{"name":"窗台与立面","key":"side","cam":"P11 · 04  窗台与立面","ev":0.32},{"name":"商学院蓝色门架","key":"gateway","cam":"P12 · 05  商学院蓝色门架","ev":0.943},{"name":"院内转角连廊","key":"court","cam":"P12 · 06  院内转角连廊","ev":0.953},{"name":"物流教学区货架","key":"rack","cam":"P12 · 07  物流教学区货架","ev":2.228},{"name":"电商运营实训室","key":"pc","cam":"P12 · 08  电商运营实训室","ev":2.29},{"name":"小组讨论布置","key":"fold","cam":"P12 · 09  小组讨论布置","ev":2.29},{"name":"分组实训桌","key":"desk","cam":"P12 · 10  分组实训桌","ev":2.14},{"name":"内院树池与实训室","key":"gateyard","cam":"P12 · 11  内院树池与实训室","ev":0.92},{"name":"东翼挑廊","key":"eastwalk","cam":"P12 · 12  东翼挑廊","ev":0.32}]},{"k":"C03","name":"青工楼1号","group":"生活与教学","official_name":"青工楼1号","note":"看一号楼后侧的窗洞和凹廊，再转到山墙看屋面交接。保留阳台、晾晒杆和外机检修空间。","pos":[12.4304,79.3782],"file":"C03_Qinggong_1_青工楼1号.blend","stats":[["深窗洞","90","处"],["凹廊","32","处"],["坡屋面瓦","12,532","片"]],"size":7.8,"cameras":10,"feature":"top","dims":[61.0,38.0,23.5],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"阳台与设备","key":"top","cam":"P11 · 03  阳台与设备","ev":0.32},{"name":"首层柱脚","key":"ground","cam":"P11 · 04  首层柱脚","ev":0.32},{"name":"入口门斗","key":"door","cam":"P11 · 05  入口门斗","ev":0.32},{"name":"栏杆与晾衣杆","key":"rail","cam":"P11 · 06  栏杆与晾衣杆","ev":0.32},{"name":"屋面","key":"roof","cam":"P11 · 07  屋面","ev":0.32},{"name":"青工楼端面与北侧阳台","key":"gable","cam":"P12 · 08  青工楼端面与北侧阳台","ev":0.5},{"name":"北侧阳台","key":"north","cam":"P12 · 09  北侧阳台","ev":0.696},{"name":"小山墙与屋谷","key":"dormer","cam":"P12 · 10  小山墙与屋谷","ev":0.428}]},{"k":"C04","name":"青工楼2号","group":"生活与教学","official_name":"青工楼2号","note":"二号楼顺着原有尺度调整窗洞与屋面。红瓦挑檐覆盖退入立面的凹廊，入口玻璃后是门厅。","pos":[11.6883,72.749],"file":"C04_Qinggong_2_青工楼2号.blend","stats":[["深窗洞","100","处"],["凹廊","32","处"],["坡屋面瓦","15,456","片"]],"size":7.9,"cameras":7,"feature":"bay","dims":[68.0,21.8,23.8],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"阳台与窗扇","key":"bay","cam":"P11 · 03  阳台与窗扇","ev":0.32},{"name":"门厅","key":"entry","cam":"P11 · 04  门厅","ev":0.32},{"name":"青工楼端面与北侧阳台","key":"gable","cam":"P12 · 05  青工楼端面与北侧阳台","ev":0.623},{"name":"北侧阳台","key":"north","cam":"P12 · 06  北侧阳台","ev":0.696},{"name":"小山墙与屋谷","key":"dormer","cam":"P12 · 07  小山墙与屋谷","ev":0.428}]},{"k":"C04b","name":"校医室","group":"生活与教学","official_name":"校医室","note":"红瓦门廊接到候诊区。屏风、座椅和服务台按房间现有开口布置，内部陈设为示意。","pos":[10.7653,65.3176],"file":"C04b_Clinic_校医室.blend","stats":[["候诊座位","15","个"],["服务台","1","处"],["落水管","9","根"]],"size":6.8,"cameras":8,"feature":"entry","dims":[60.6,23.4,17.6],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"校医室入口","key":"entry","cam":"P11 · 03  校医室入口","ev":0.32},{"name":"外墙与遮檐","key":"side","cam":"P11 · 04  外墙与遮檐","ev":0.32},{"name":"医务室候诊走廊","key":"clinic","cam":"P12 · 05  医务室候诊走廊","ev":2.957},{"name":"接诊室服务台","key":"desk","cam":"P12 · 06  接诊室服务台","ev":2.586},{"name":"候诊区排椅","key":"chair","cam":"P12 · 07  候诊区排椅","ev":2.602},{"name":"候诊区内侧","key":"wait","cam":"P12 · 08  候诊区内侧","ev":2.473}]},{"k":"C05","name":"俊逸园 · 男生一栋","group":"生活与教学","official_name":"男生一栋_俊逸园","note":"东侧通学路接到宿舍入口。外立面增加白色凸窗、设备托架与通风孔，内院仍保留可站立的晾晒阳台。","pos":[10.4768,52.0994],"file":"C05_Junyi_男生一栋_俊逸园.blend","stats":[["凸窗","194","组"],["通风格栅","40","处"],["坡屋面瓦","64,964","片"]],"size":19.5,"cameras":8,"feature":"outer","dims":[86.5,92.5,26.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"外廊与空调","key":"outer","cam":"P11 · 03  外廊与空调","ev":0.32},{"name":"东侧入口","key":"front","cam":"P11 · 04  东侧入口","ev":0.32},{"name":"北侧阶梯","key":"stairs","cam":"P11 · 05  北侧阶梯","ev":0.32},{"name":"东南角山墙与题字","key":"creed","cam":"P12 · 06  东南角山墙与题字","ev":0.468},{"name":"通风阁与屋面出管","key":"vents","cam":"P12 · 07  通风阁与屋面出管","ev":0.452},{"name":"沿街成对凸窗","key":"street","cam":"P12 · 08  沿街成对凸窗","ev":0.574}]},{"k":"C07","name":"逸群园 · 男生二栋","group":"生活与教学","official_name":"男生二栋_逸群园","note":"顺着双语题字山墙转到内院，可见跨院钢桥和有檐步道。两侧的空调设备和护栏给桥头留出通道。","pos":[9.3172,32.8768],"file":"C07_Yiqun_男生二栋_逸群园.blend","stats":[["凸窗","103","组"],["跨院钢桥","2","座"],["坡屋面瓦","60,112","片"]],"size":17.9,"cameras":10,"feature":"turn","dims":[97.3,87.5,27.1],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"南侧转角","key":"turn","cam":"P11 · 03  南侧转角","ev":0.32},{"name":"东入口","key":"entry","cam":"P11 · 04  东入口","ev":0.32},{"name":"楼前阶梯","key":"south","cam":"P11 · 05  楼前阶梯","ev":0.32},{"name":"双语山墙与楼梯前室","key":"bilingual","cam":"P12 · 06  双语山墙与楼梯前室","ev":0.453},{"name":"端廊坡瓦与檐口","key":"redtiles","cam":"P12 · 07  端廊坡瓦与檐口","ev":0.486},{"name":"内院与北侧端墙","key":"court","cam":"P12 · 08  内院与北侧端墙","ev":0.538},{"name":"跨院钢廊和红瓦走廊","key":"access","cam":"P12 · 09  跨院钢廊和红瓦走廊","ev":0.573},{"name":"钢廊桥面","key":"bridge","cam":"P12 · 10  钢廊桥面","ev":0.485}]},{"k":"C09","name":"秀雅园南翼 · 女生4栋","group":"生活与教学","official_name":"女生4栋_秀雅园南翼","note":"秀雅园入口两侧补齐连接跨与红瓦山墙。室内用浅蓝墙面和白色床帐，六床样板间的位置按现有开间推定。","pos":[47.539,35.7201],"file":"C09_Xiuya_South_女生4栋_秀雅园南翼.blend","stats":[["样板床位","6","个"],["样板书桌","6","张"],["侧廊","4","处"]],"size":13.3,"cameras":11,"feature":"step","dims":[110.0,50.5,28.5],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"入口广场与阶梯","key":"step","cam":"P11 · 03  入口广场与阶梯","ev":0.32},{"name":"内侧阳台","key":"back","cam":"P11 · 04  内侧阳台","ev":0.32},{"name":"秀雅园六床寝室示例","key":"berth","cam":"P12 · 05  秀雅园六床寝室示例","ev":1.456},{"name":"独立书桌和储物柜","key":"loft","cam":"P12 · 06  独立书桌和储物柜","ev":1.41},{"name":"寝室与公共走道","key":"inside","cam":"P12 · 07  寝室与公共走道","ev":1.532},{"name":"床帐和上铺床梯","key":"bed","cam":"P12 · 08  床帐和上铺床梯","ev":1.453},{"name":"西山墙与侧廊","key":"side","cam":"P12 · 09  西山墙与侧廊","ev":0.477},{"name":"秀雅园门厅与连廊","key":"porch","cam":"P12 · 10  秀雅园门厅与连廊","ev":0.49},{"name":"秀雅园凸窗和通风孔","key":"facade","cam":"P12 · 11  秀雅园凸窗和通风孔","ev":0.436}]},{"k":"C10","name":"秀雅园中翼 · 女生4栋","group":"生活与教学","official_name":"女生4栋_秀雅园中翼","note":"中翼抬高部分屋面，补上带护栏的连接走廊。东侧落水管在底层转向墙边，检修口朝向步道。","pos":[46.6544,30.2103],"file":"C10_Xiuya_Mid_女生4栋_秀雅园中翼.blend","stats":[["凸窗","91","组"],["连接走廊","4","段"],["坡屋面瓦","22,376","片"]],"size":10.4,"cameras":7,"feature":"bay","dims":[93.6,39.0,28.5],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"窗扇与阳台","key":"bay","cam":"P11 · 03  窗扇与阳台","ev":0.32},{"name":"单元门厅","key":"entry","cam":"P11 · 04  单元门厅","ev":0.32},{"name":"中翼架空连廊","key":"link","cam":"P12 · 05  中翼架空连廊","ev":0.493},{"name":"跨院通道","key":"lane","cam":"P12 · 06  跨院通道","ev":1.308},{"name":"院角方亭与高低坡顶","key":"saddle","cam":"P12 · 07  院角方亭与高低坡顶","ev":0.422}]},{"k":"C11","name":"秀雅园北翼与角楼 · 女生4栋","group":"生活与教学","official_name":"女生4栋_秀雅园北翼与角楼","note":"从北翼可看到角楼与连廊相接。立面随楼层调整白框凸窗，屋顶保留高低错开的坡面。","pos":[46.6401,22.2312],"file":"C11_Xiuya_North_女生4栋_秀雅园北翼与角楼.blend","stats":[["凸窗","83","组"],["连接走廊","4","段"],["坡屋面瓦","24,710","片"]],"size":9.3,"cameras":7,"feature":"entry","dims":[83.9,53.9,30.6],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"门厅","key":"entry","cam":"P11 · 03  门厅","ev":0.32},{"name":"外廊细部","key":"bay","cam":"P11 · 04  外廊细部","ev":0.32},{"name":"通往角楼的连廊","key":"link","cam":"P12 · 05  通往角楼的连廊","ev":0.604},{"name":"斜廊和转角门洞","key":"lane","cam":"P12 · 06  斜廊和转角门洞","ev":1.308},{"name":"秀雅园北翼角楼","key":"tower","cam":"P12 · 07  秀雅园北翼角楼","ev":0.41}]},{"k":"C12","name":"轩宇楼 · 女生3A","group":"生活与教学","official_name":"女生3A_轩宇楼","note":"轩宇楼的左翼局部抬高，形成错层屋顶。红瓦门廊下对齐原入口，凸窗下保留细小的通风开口。","pos":[18.3456,17.7917],"file":"C12_Xuanyu_3A_女生3A_轩宇楼.blend","stats":[["凸窗","58","组"],["加高开间","4","个"],["通风口","20","处"]],"size":8.4,"cameras":6,"feature":"bay","dims":[63.6,28.0,28.1],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"凸窗与空调托板","key":"bay","cam":"P11 · 03  凸窗与空调托板","ev":0.461},{"name":"轩宇楼山花门廊","key":"entry","cam":"P11 · 04  轩宇楼山花门廊","ev":0.49},{"name":"四开间高跨","key":"step","cam":"P12 · 05  四开间高跨","ev":0.427},{"name":"屋脊通风阁","key":"hood","cam":"P12 · 06  屋脊通风阁","ev":0.418}]},{"k":"C13","name":"玉临楼 · 女生3B","group":"生活与教学","official_name":"女生3B_玉临楼","note":"从球场望向玉临楼，可以看到开放式外廊与两处屋顶通风构件。入口平台与台阶按原地形衔接。","pos":[26.3655,17.2175],"file":"C13_Yulan_3B_女生3B_玉临楼.blend","stats":[["凸窗","77","组"],["开放外廊","8","处"],["通风口","34","处"]],"size":9.1,"cameras":7,"feature":"port","dims":[79.5,29.3,25.8],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"玉临楼正门和敞廊","key":"port","cam":"P11 · 03  玉临楼正门和敞廊","ev":0.445},{"name":"玉临楼临球场一侧","key":"bay","cam":"P11 · 04  玉临楼临球场一侧","ev":0.46},{"name":"门斗内景","key":"entrance","cam":"P11 · 05  门斗内景","ev":0.32},{"name":"西侧层廊","key":"flank","cam":"P12 · 06  西侧层廊","ev":0.62},{"name":"错坡与通风帽","key":"vents","cam":"P12 · 07  错坡与通风帽","ev":0.42}]},{"k":"C14","name":"9栋女生公寓","group":"生活与教学","official_name":"9栋女生公寓","note":"临路正面保留五层，后翼第六层按建设资料和遮挡关系推定。侧面可以看见前后屋脊的高度差。","pos":[33.7905,17.5811],"file":"C14_Dorm_9_9栋女生公寓.blend","stats":[["凸窗","54","组"],["推定开间","11","个"],["通风口","14","处"]],"size":8.0,"cameras":5,"feature":"entry","dims":[47.6,44.0,28.9],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"九栋前廊与踏步","key":"entry","cam":"P11 · 03  九栋前廊与踏步","ev":0.402},{"name":"白色窗扇与窗侧五金","key":"bay","cam":"P11 · 04  白色窗扇与窗侧五金","ev":0.41},{"name":"前后屋面和退台窗","key":"tiers","cam":"P12 · 05  前后屋面和退台窗","ev":0.42}]},{"k":"C15","name":"博雅楼 · 男生5栋","group":"生活与教学","official_name":"男生5栋_博雅楼","note":"站在三层连廊可看到博雅楼两翼的凸窗。六床样板间参考校园全景的砖纹贴面和钢架床，楼内位置为推定。","pos":[30.5659,26.6151],"file":"C15_Boya_5_男生5栋_博雅楼.blend","stats":[["样板床位","6","个"],["凸窗","303","组"],["坡屋面瓦","49,789","片"]],"size":19.7,"cameras":14,"feature":"long","dims":[130.3,46.5,28.4],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"沿街立面","key":"long","cam":"P11 · 03  沿街立面","ev":0.32},{"name":"单元门厅","key":"entry","cam":"P11 · 04  单元门厅","ev":0.32},{"name":"博雅楼凸窗与机位","key":"frontbay","cam":"P12 · 05  博雅楼凸窗与机位","ev":0.391},{"name":"外机护栏和窗侧面","key":"shelf","cam":"P12 · 06  外机护栏和窗侧面","ev":0.373},{"name":"退台平窗与通风阁","key":"upper","cam":"P12 · 07  退台平窗与通风阁","ev":0.394},{"name":"北立面成对凸窗","key":"north","cam":"P12 · 08  北立面成对凸窗","ev":0.644},{"name":"博雅楼六床寝室示例","key":"berth","cam":"P12 · 09  博雅楼六床寝室示例","ev":1.456},{"name":"独立书桌和储物柜","key":"loft","cam":"P12 · 10  独立书桌和储物柜","ev":1.41},{"name":"寝室与公共走道","key":"inside","cam":"P12 · 11  寝室与公共走道","ev":1.532},{"name":"竹席和上铺床梯","key":"bed","cam":"P12 · 12  竹席和上铺床梯","ev":1.453},{"name":"博雅楼小门廊","key":"end","cam":"P12 · 13  博雅楼小门廊","ev":0.586},{"name":"三层端廊和双层瓦檐","key":"loggia","cam":"P12 · 14  三层端廊和双层瓦檐","ev":0.496}]},{"k":"D01","name":"体育馆","group":"体育与配套","official_name":"体育馆","note":"两侧斜檐支在钢桁架上。进入馆内可以看到舞台、扩声设备和夹层。场地可在羽毛球与篮球布置之间切换。","pos":[29.9593,35.9493],"file":"D01_Gymnasium_体育馆.blend","stats":[["羽毛球场","12","片"],["篮球场","2","片"],["主桁架","11","榀"]],"size":6.4,"cameras":13,"feature":"entry","dims":[77.3,48.8,24.6],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"正面入口","key":"entry","cam":"P11 · 03  正面入口","ev":0.32},{"name":"门厅玻璃","key":"glass","cam":"P11 · 04  门厅玻璃","ev":0.32},{"name":"北侧入口","key":"back","cam":"P11 · 05  北侧入口","ev":0.32},{"name":"弧形屋面","key":"top","cam":"P11 · 06  弧形屋面","ev":0.32},{"name":"南立面与檐口","key":"match","cam":"P12 · 07  南立面与檐口","ev":0.32},{"name":"夹层望向舞台","key":"indoors","cam":"P12 · 08  夹层望向舞台","ev":2.96},{"name":"羽毛球场与钢桁架","key":"inside","cam":"P12 · 09  羽毛球场与钢桁架","ev":3.16},{"name":"台口与小球网","key":"net","cam":"P12 · 10  台口与小球网","ev":2.89},{"name":"球场与移动篮架","key":"near","cam":"P12 · 11  球场与移动篮架","ev":3.21},{"name":"篮球布场 · 篮架近景","key":"jump","cam":"P12 · 12  篮球布场 · 篮架近景","ev":3.09},{"name":"篮球布场 · 枫木地板","key":"ball","cam":"P12 · 13  篮球布场 · 枫木地板","ev":3.07}]},{"k":"D02","name":"体育场西看台与主席台","group":"体育与配套","official_name":"体育场西看台与主席台","note":"西看台的一侧是升旗台。主席台的两条侧通道接到四排阶台，檐下布置投光灯、扬声器和电子屏。","pos":[26.4236,61.7089],"file":"D02_Stadium_WestStand_体育场西看台与主席台.blend","stats":[["投光灯","6","盏"],["主席台","4","排"],["侧通道","2","条"]],"size":3.5,"cameras":6,"feature":"press","dims":[18.3,58.4,15.1],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"开放式主席台","key":"press","cam":"P11 · 03  开放式主席台","ev":0.32},{"name":"看台与踏步","key":"end","cam":"P11 · 04  看台与踏步","ev":0.32},{"name":"主席台内侧与阶梯","key":"entry","cam":"P11 · 05  主席台内侧与阶梯","ev":0.72},{"name":"升旗台与西看台","key":"ceremony","cam":"P12 · 06  升旗台与西看台","ev":0.32}]},{"k":"D03","name":"体育场北侧弧形看台","group":"体育与配套","official_name":"体育场北侧弧形看台","note":"蓝色看台沿北侧弯道展开。座面按弧段分缝，红色通道铺防滑条，局部有雨水流过的浅痕。","pos":[31.7161,46.561],"file":"D03_Stadium_NorthStand_体育场北侧弧形看台.blend","stats":[["看台分缝","496","处"],["防滑条","208","道"],["扶手","2","道"]],"size":3.4,"cameras":5,"feature":"arc","dims":[94.4,17.9,8.2],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"弧形看台","key":"arc","cam":"P11 · 03  弧形看台","ev":0.32},{"name":"踏步与扶手","key":"near","cam":"P11 · 04  踏步与扶手","ev":0.32},{"name":"看台端部","key":"end","cam":"P11 · 05  看台端部","ev":0.32}]},{"k":"D04","name":"校区建设指挥部","group":"体育与配套","official_name":"校区建设指挥部","note":"入口楼梯顺坡连接门厅和外侧道路。会议室按建筑开间布置，座位和展示图用于示意空间尺度。","pos":[31.7314,80.8964],"file":"D04_CommandCenter_校区建设指挥部.blend","stats":[["会议席","14","个"],["门斗","4","处"],["屋面立缝","380","段"]],"size":8.3,"cameras":9,"feature":"front","dims":[97.1,19.7,11.8],"shots":[{"name":"建筑全景","key":"hero","cam":"P11 · 01  建筑全景","ev":0.32},{"name":"背面与屋顶","key":"alt","cam":"P11 · 02  背面与屋顶","ev":0.32},{"name":"西侧门厅","key":"front","cam":"P11 · 03  西侧门厅","ev":0.32},{"name":"东侧门厅","key":"east","cam":"P11 · 04  东侧门厅","ev":0.32},{"name":"办公楼立面","key":"wide","cam":"P11 · 05  办公楼立面","ev":0.32},{"name":"指挥部会议室","key":"meeting","cam":"P12 · 06  指挥部会议室","ev":2.361},{"name":"会议桌与展板","key":"table","cam":"P12 · 07  会议桌与展板","ev":2.37},{"name":"校园模型展板","key":"plan","cam":"P12 · 08  校园模型展板","ev":2.17},{"name":"彩钢板连廊","key":"link","cam":"P12 · 09  彩钢板连廊","ev":0.465}]}],"scenes":[{"k":"B01","id":"gateS","name":"南门校名石","ev":0.31,"lens":43,"station":[66.79035,89.49701,330.09]},{"k":"B01","id":"gateAcross","name":"南门与门房","ev":0.303,"lens":39,"station":[67.97291,91.47269,331.67]},{"k":"B01","id":"stoneS","name":"石刻与花池","ev":0.22,"lens":43,"station":[65.5102,88.39208,1.87]},{"k":"B01","id":"gateWindow","name":"值班室看校门","ev":1.933,"lens":25.1,"station":[67.29657,85.35947,224.09]},{"k":"","id":"axisSign","name":"南门中轴远望","ev":0.367,"zone":"南门中轴","near":"B01","look":"axisEye","note":"沿中轴向北看。校名石、两侧门房和棕榈带依次展开。伸缩门处在收起位置。","lens":41,"station":[65.52069,91.92076,0.69]},{"k":"","id":"axisEye","name":"希望之瞳","ev":0.44,"zone":"南门中轴","near":"B01","look":"axisEye","note":"红色雕塑、金球和下方的迎宾字牌构成南门中轴的第一处景观。转到环视可以看清它和校门的位置关系。","lens":41.89,"station":[65.46633,85.32797,359.54]},{"k":"","id":"axisHeart","name":"迎宾牌与分校徽记","ev":0.327,"zone":"南门中轴","near":"B01","look":"axisEye","note":"观察徽记、文字描边和红色立体字的侧面。可辨认部分按分校公开照片重建，厚度和局部收口按现场尺度推定。","lens":28,"station":[65.38302,83.2517,13.63]},{"k":"","id":"axisLight","name":"五头花灯与石栏","ev":0.415,"zone":"南门中轴","near":"B01","look":"axisEye","note":"沿中轴布置五头路灯和石栏。灯杆的颜色、分叉轮廓和栏杆节奏参照校门附近的景观照片。","lens":23,"station":[66.17959,82.03282,39.21]},{"k":"","id":"huizhi","name":"慧智园入口","ev":0.54,"zone":"慧智园","near":"B02a","look":"magicCube","note":"从台阶下看蓝金色雕塑，四周有木廊围合。花丛的疏密和廊架尺寸按模型场地补足。","lens":36,"station":[65.082,61.64626,5.71]},{"k":"","id":"magicCube","name":"智慧魔方","ev":0.458,"zone":"慧智园","near":"B02a","look":"magicCube","note":"倾斜的立方体由蓝色框架、金色包边和圆形装饰构成。转动环视可以对照台阶两侧的高差。","lens":36.18,"station":[65.31614,59.85083,358.66]},{"k":"","id":"galleryGate","name":"廉韵亭与展板","ev":1.753,"zone":"慧智园","near":"B02a","look":"galleryWood","note":"匾额和木廊构件取自慧智园公开照片。两侧展板保留原有的红边和排布节奏。","lens":20,"station":[64.82041,56.53111,223.82]},{"k":"","id":"galleryWood","name":"慧智园廊下","ev":1.615,"zone":"慧智园","near":"B02a","look":"galleryWood","note":"从木廊内侧近看格栅、坐凳和展板。背面的配图取自本次建筑模型渲染，版面为示意。","lens":18,"station":[64.71169,57.46287,304.22]},{"k":"A07","id":"axisWide","name":"教学区与行政楼","ev":0.247,"lens":27.1,"station":[66.97588,87.43558,313.94]},{"k":"A07","id":"A07_door","name":"上善楼入口","ev":0.263,"lens":29.5,"station":[61.04212,79.84952,344.29]},{"k":"A07","id":"A07_sign","name":"上善楼山墙","ev":0.31,"lens":34,"station":[55.6154,78.69511,55.62]},{"k":"A07","id":"eastWing","name":"上善楼东侧与南门","ev":1.122,"note":"从中轴旁回望南门，阳台右侧是上善楼东端的竖排楼名。转到“上善楼山墙”可对照西端的另一组字。","lens":26.9,"station":[65.37904,72.77287,206.95]},{"k":"A07","id":"teaClose","name":"钢架雨棚","ev":0.281,"lens":31,"station":[60.85343,79.34323,349.43]},{"k":"A07","id":"passLook","name":"上善楼二层通廊","ev":1.544,"lens":18,"station":[60.71475,76.97225,355.49]},{"k":"A07","id":"classroom","name":"教室后排望向讲台","ev":3.446,"lens":23,"station":[63.03898,76.13967,233.68]},{"k":"A07","id":"roomDoor","name":"走廊与教室门","ev":3.08,"lens":29,"station":[62.14475,75.67873,100.73]},{"k":"A07","id":"passEnd","name":"从通廊望向践行楼","ev":1.177,"lens":20,"station":[60.55742,75.31156,10.04]},{"k":"A07","id":"stairOut","name":"半层平台与楼梯窗","ev":2.213,"lens":17,"station":[61.81939,75.37819,3.32]},{"k":"A07","id":"ridgeClose","name":"灰瓦与屋面百叶","ev":0.323,"lens":44,"station":[63.16085,78.16673,297.56]},{"k":"A08","id":"A08_door","name":"践行楼前庭","ev":0.278,"lens":20.9,"station":[60.79352,71.05912,15.65]},{"k":"A08","id":"mottoWall","name":"校训与教学楼外廊","ev":1.411,"note":"右列“厚德笃学”，左列“惟实励新”。两列错开一字，金属字跨过白色与蓝灰色墙面的交界。安装位置依照片推定。","lens":35.6,"station":[65.68349,70.64894,295.25]},{"k":"A08","id":"bilingualWall","name":"双语题字与行政楼","ev":1.588,"note":"“中华民族一家亲、同心共筑中国梦”上方各有一行壮文。背景中的红瓦建筑是判断题字方位的线索，分校照片没有标明楼号。","lens":40.71,"station":[65.63757,67.75387,296.94]},{"k":"A05","id":"A05_approach","name":"藏修楼外梯","ev":0.311,"lens":26.11,"station":[51.95881,78.16228,54.21]},{"k":"A06","id":"A06_door","name":"玉成楼入口","ev":0.336,"lens":31,"station":[53.62096,71.52134,345.07]},{"k":"A06","id":"blueRow","name":"玉成楼与践行楼北侧","ev":1.158,"note":"由西向东看玉成楼与践行楼。两栋楼的楼名都在西端阳台的北侧，背后是笃行楼与飞梦湖一带。","lens":34.27,"station":[47.69972,61.70101,125.04]},{"k":"A04","id":"A04_door","name":"探源楼入口","ev":0.284,"lens":19.84,"station":[44.60664,78.20312,350.53]},{"k":"A03","id":"A03_door","name":"物华楼前庭","ev":0.303,"lens":25.8,"station":[44.01675,70.80474,16.53]},{"k":"A02","id":"A02_door","name":"景明楼入口","ev":0.299,"lens":34.5,"station":[45.94938,62.59092,343.75]},{"k":"A01","id":"A01_door","name":"启智楼正门","ev":0.346,"lens":35.7,"station":[44.12468,56.22635,15.3]},{"k":"A01","id":"A01_rear","name":"启智楼背廊","ev":1.585,"lens":28.7,"station":[45.87884,46.43875,217.36]},{"k":"B02b","id":"adminSteps","name":"行政楼前庭","ev":0.318,"lens":25.7,"station":[55.76531,64.2623,3.6]},{"k":"B02b","id":"sunroof","name":"门廊采光井","ev":1.081,"lens":20,"station":[56.13571,60.64226,312.89]},{"k":"B02a","id":"libNE","name":"图书馆北立面","ev":1.456,"lens":29,"station":[58.08905,45.23397,227.01]},{"k":"B02a","id":"libDoor","name":"图书馆门廊","ev":1.927,"lens":24.5,"station":[56.4398,45.46634,184.64]},{"k":"B02a","id":"libraryReturn","name":"从借阅大厅望向广场","ev":1.781,"lens":18.7,"station":[56.39253,49.88934,347.4]},{"k":"B02a","id":"studyRoom","name":"阅览区与书库","ev":2.868,"lens":23,"station":[56.38024,51.3457,78.65]},{"k":"B02a","id":"stackAisle","name":"阅览区书架通道","ev":2.783,"lens":24,"station":[57.43247,50.33247,180.16]},{"k":"","id":"libStone","name":"图书馆前庭与题字石","ev":2.346,"zone":"图书馆前庭","near":"B02a","look":"stoneInk","note":"题字石与入口同框。石材的灰黄相间、红色窗下墙和台阶旁的矮篱来自分校图书馆正面照，石头朝向沿用原工程。","lens":13.4,"station":[58.1308,46.31169,220.49]},{"k":"","id":"stoneInk","name":"题字石凹刻与矮篱","ev":2.475,"zone":"图书馆前庭","near":"B02a","look":"stoneInk","note":"红色笔画沿照片中可辨的边缘重建，漆面嵌入石体。凿刻深度按光影关系推定。","lens":32,"station":[57.90167,46.28217,164.59]},{"k":"","id":"libVent","name":"弧窗与外倾窗扇","ev":1.849,"zone":"图书馆前庭","near":"B02a","look":"stoneInk","note":"弧面竖窗沿各自的切线安装。外倾窗扇绕上边缘展开，侧面可见撑杆，窗后配有卷帘或布帘。具体开合状态为推定。","lens":45,"station":[56.7718,48.02301,242.93]},{"k":"","id":"pondSlope","name":"从山坡望向图书馆","ev":0.991,"zone":"图书馆北侧","near":"B02a","look":"pondFoot","note":"从坡上回看图书馆和水面。构图参考分校公布的远景，校外塔楼和山林在远处露出。","lens":21.7,"station":[56.47217,32.1744,168.55]},{"k":"","id":"pondPlan","name":"北侧水塘与环形步道","ev":0.474,"zone":"图书馆北侧","near":"B02a","look":"pondFoot","note":"环形步道环绕小水塘。岸线、步道和西侧坡道沿用原有位置，压顶石和岸边种植按场地补足。","lens":24.12,"station":[56.86456,33.67347,146.89]},{"k":"","id":"pondFoot","name":"从北岸看图书馆","ev":0.895,"zone":"图书馆北侧","near":"B02a","look":"pondFoot","note":"图书馆北立面映在水中。水面沿用原有标高，浅色花朵和浮叶集中在近岸。","lens":33,"station":[58.62709,35.12472,191.26]},{"k":"","id":"pondPad","name":"浮叶和岸边草丛","ev":0.643,"zone":"图书馆北侧","near":"B02a","look":"pondFoot","note":"贴近水面看浮叶的叶脉、微卷的叶缘和岸石的湿痕。水生植物的种类、数量和花期为推定。","lens":52,"station":[58.81818,35.83385,265.59]},{"k":"","id":"readingGrove","name":"行知书苑","ev":0.617,"zone":"行知书苑","near":"B02a","look":"","note":"林间开卷形景石旁是弧形步道。可以比较路面接缝、花池边缘和树荫的尺度。","lens":26,"station":[75.74369,52.30468,41.27]},{"k":"","id":"feimengHall","name":"飞梦亭","ev":1.374,"zone":"飞梦湖畔","near":"B02a","look":"feimengHall","note":"从榕树旁望向亭前石阶。树干有板根与垂落的气根，亭子檐角和柱色参照分校湖景照片。","lens":25,"station":[70.66373,70.71424,333.6]},{"k":"","id":"feimengTablet","name":"飞梦亭匾额与楹联","ev":1.521,"zone":"飞梦湖畔","near":"B02a","look":"feimengHall","note":"近看飞梦亭的匾额、楹联和檐下构件。栏边花丛和竹子按树荫范围布置。","lens":22,"station":[70.50028,70.17234,336.8]},{"k":"","id":"lakeBirds","name":"飞梦湖水纹","ev":0.57,"zone":"飞梦湖畔","near":"B03","look":"lake","note":"两只绿头鸭的头颈、覆羽和卷尾分别建模。近处的水纹随朝向展开，远处的灰白水禽参照分校湖景照布置。物种和姿态为推定。","lens":48,"station":[70.22514,73.8496,51.25]},{"k":"","id":"lake","name":"飞梦湖与实训楼","ev":0.443,"zone":"飞梦湖畔","near":"B03","look":"lake","note":"从湖岸向实训楼方向看。红色屋面倒映在水上，近岸有水草，水面保留了水禽游动留下的波纹。","lens":36,"station":[68.47672,76.74484,61.52]},{"k":"","id":"lakeHill","name":"湖心岛与笃行楼","ev":0.36,"zone":"飞梦湖畔","near":"B03","look":"lake","note":"湖心岛的植被遮住实训楼底部，楼梯和屋檐在树冠之间露出。远山沿用原工程轮廓。","lens":40,"station":[69.81447,75.57015,73.6]},{"k":"B03","id":"trainingWide","name":"实训楼群","ev":0.281,"lens":26.94,"station":[73.66095,76.10926,65.1]},{"k":"B03","id":"B03_court","name":"实训大楼中庭","ev":0.722,"lens":27,"station":[79.47597,66.6242,89.98]},{"k":"B03","id":"windowLight","name":"实训楼挑空门厅","ev":1.694,"lens":18.7,"station":[82.01827,66.05624,140.05]},{"k":"B03","id":"corridorView","name":"实训楼玻璃连廊","ev":2.299,"lens":20,"station":[81.45167,60.31243,19.99]},{"k":"B03","id":"B03_west","name":"笃行楼立面","ev":0.413,"lens":36,"station":[78.21002,61.25426,111.63]},{"k":"B03","id":"lakeStair","name":"临湖转梯与弧形平台","ev":0.33,"lens":45,"station":[76.76447,61.22589,74.31]},{"k":"B04","id":"eastAtrium","name":"实训东区拱门","ev":0.866,"lens":18.7,"station":[87.54573,73.489,336.24]},{"k":"B04","id":"B04_lantern","name":"实训东区转角外廊","ev":0.451,"lens":33.05,"station":[93.76417,76.94892,330.89]},{"k":"B04","id":"eastLab","name":"计算机实训室","ev":2.458,"lens":24,"station":[89.58177,61.8779,88.29]},{"k":"","id":"mealApproach","name":"食堂南侧通学路","ev":0.513,"zone":"食堂南侧","near":"C01","look":"","note":"食堂沿街的一面有出入口、蓝色雨棚和共享单车停放区。停车位按照现有道路宽度布置。","lens":29,"station":[18.65343,65.89528,76.12]},{"k":"C01","id":"CanteenA","name":"食堂南立面","ev":0.412,"lens":34.56,"station":[23.99388,66.9576,298.42]},{"k":"C01","id":"CanteenB","name":"食堂东侧步道","ev":0.805,"lens":28,"station":[25.30343,63.02709,332.48]},{"k":"C01","id":"hallRoof","name":"食堂玻璃天窗","ev":0.361,"lens":37,"station":[18.81725,61.83261,55.59]},{"k":"C01","id":"hallView","name":"天窗下的餐厅","ev":2.799,"lens":19.8,"station":[20.1025,59.99843,344.2]},{"k":"C01","id":"lunch","name":"格栅吊顶与取餐区","ev":2.13,"lens":28,"station":[19.0974,59.67553,224.28]},{"k":"C01","id":"dinner","name":"下层餐厅与排队走道","ev":2.496,"lens":23,"station":[18.95083,56.20144,0.52]},{"k":"C02","id":"BizWalk","name":"智慧商学院","ev":0.258,"lens":28.08,"station":[22.62236,80.56637,312.1]},{"k":"C02","id":"collegeGate","name":"商学院蓝色门架","ev":0.943,"lens":27,"station":[21.87101,77.43533,359.26]},{"k":"C02","id":"collegeLab","name":"电商运营实训室","ev":2.29,"lens":27,"station":[20.11365,73.59791,66.08]},{"k":"C02","id":"collegeLogistics","name":"物流教学区货架","ev":2.228,"lens":25,"station":[21.87129,73.63785,12.47]},{"k":"C03","id":"AC_detail","name":"青工楼阳台外机与管线","ev":1.029,"lens":28.0,"station":[10.91288,81.91107,270.01]},{"k":"C03","id":"C03_top","name":"青工楼一号阳台","ev":0.371,"lens":40,"station":[12.86827,82.65999,349.85]},{"k":"C03","id":"roofAcross","name":"青工楼屋顶集热器","ev":0.371,"lens":39,"station":[14.4461,82.62041,317.36]},{"k":"C04","id":"C04_entry","name":"青工楼二号入口","ev":0.331,"lens":37,"station":[11.9346,76.41006,349.65]},{"k":"C04b","id":"C04b_side","name":"校医室红瓦门廊","ev":0.374,"lens":33.19,"station":[13.09218,68.12407,302.27]},{"k":"C04b","id":"nurse","name":"医务室候诊走廊","ev":2.957,"lens":24,"station":[10.69072,66.09491,358.72]},{"k":"","id":"bikeAisle","name":"俊逸园东侧停车带","ev":0.914,"zone":"俊逸园东侧","near":"C05","look":"bikeAisle","note":"沿东侧步道查看停车带与树池的关系。前后轮和脚撑分别跟随铺地，不同车位的角度略有变化。","lens":37,"station":[15.91725,56.92855,330.87]},{"k":"","id":"bikeStand","name":"共享单车与停车线","ev":1.046,"zone":"俊逸园东侧","near":"C05","look":"bikeAisle","note":"近看车轮辐条、脚踏和支架。蓝色车身参照校园单车照片，车数和停放状态按场地估计。","lens":31,"station":[15.7961,54.3737,323.9]},{"k":"C05","id":"C05_stairs","name":"俊逸园北门","ev":1.618,"lens":27.35,"station":[11.84121,42.06599,192.66]},{"k":"C05","id":"balconyEast","name":"俊逸园内院阳台","ev":1.523,"lens":23.4,"station":[8.79787,47.73259,190.31]},{"k":"C05","id":"C05_outer","name":"俊逸园晾晒区","ev":1.208,"lens":42,"station":[15.30056,49.13255,251.34]},{"k":"C07","id":"C07_south","name":"逸群园入口","ev":0.323,"lens":30.79,"station":[13.09131,42.12918,347.1]},{"k":"C07","id":"C07_turn","name":"逸群园阳台","ev":0.314,"lens":42.1,"station":[13.87721,42.29116,320.6]},{"k":"C07","id":"coveredWalk","name":"跨院钢廊和红瓦走廊","ev":1.508,"lens":30,"station":[14.50095,35.7168,267.19]},{"k":"C07","id":"coveredBridge","name":"钢廊桥面","ev":1.001,"lens":23,"station":[12.65336,36.69656,0.44]},{"k":"C09","id":"dormCourt","name":"秀雅园南翼","ev":0.265,"lens":24.7,"station":[48.25167,42.70435,359.89]},{"k":"C09","id":"roomXiuya","name":"秀雅园六床寝室示例","ev":1.456,"lens":20,"station":[45.9458,37.39392,178.29]},{"k":"C10","id":"C10_entry","name":"秀雅园中翼","ev":0.347,"lens":26.39,"station":[45.96044,32.65368,12.39]},{"k":"C10","id":"bridgeXiuya","name":"中翼架空连廊","ev":0.493,"lens":31,"station":[43.98138,33.80985,2.32]},{"k":"C10","id":"drainEast","name":"东侧步道与落水管","ev":1.418,"lens":21.42,"station":[51.19796,28.82383,296.91]},{"k":"C11","id":"C11_bay","name":"秀雅园北翼","ev":0.087,"lens":47,"station":[45.60798,28.11552,25.29]},{"k":"","id":"courts","name":"露天球场与轩宇楼","ev":0.434,"zone":"室外篮球场","near":"C12","look":"","note":"从球场看北面的公寓和树列。篮板、球架与场地的位置沿用原总图，篮圈下补了实体网绳。","lens":33,"station":[19.85102,33.53725,3.51]},{"k":"","id":"hoop","name":"篮板与编织网","ev":0.534,"zone":"室外篮球场","near":"C12","look":"","note":"抬头可以看清网绳从篮圈到下沿的收束和交叉。远处是宿舍区和边坡绿化。","lens":41,"station":[20.32338,28.78359,30.1]},{"k":"","id":"bleachers","name":"篮球场西侧看台","ev":0.36,"zone":"露天球场","near":"C12","look":"volleyC","note":"篮球场边的蓝色看台、台后绿篱和高杆灯参考原工程全景。灯头和检修护圈按照片比例建模。","lens":24.2,"station":[17.56401,42.41394,340.5]},{"k":"","id":"vTerrace","name":"篮球场与排球场","ev":0.351,"zone":"露天球场","near":"C12","look":"volleyC","note":"俯看三片排球场与篮球区的衔接。场地中心、标线和标高沿用总图，各球架补上底板锚栓。","lens":30,"station":[23.46939,33.27767,317.84]},{"k":"","id":"volleyC","name":"排球网与标志杆","ev":0.376,"zone":"露天球场","near":"C12","look":"volleyC","note":"在场内沿排球网看向看台外的公寓。白色网带下是方格网绳，网柱下段设防护套。","lens":24,"station":[22.46382,26.16821,296.11]},{"k":"","id":"tenHigh","name":"四片网球场","ev":0.337,"zone":"北侧网球场","near":"C11","look":"tenServe","note":"原有四片场地改为蓝色球区和绿色缓冲区。颜色参照分校体育教学部的网球场活动照片。","lens":29,"station":[45.20098,22.27438,342.53]},{"k":"","id":"downStair","name":"从山径下到网球场","ev":0.412,"zone":"北侧网球场","near":"C11","look":"tenServe","note":"从高处顺着扶手看向网球场。22 级踏步分成四段，平台顺着坡度转向，绕开原有大树。接驳做法为推定。","lens":18,"station":[45.49328,18.04911,333.81]},{"k":"","id":"fromGate","name":"球场北门与围网","ev":0.381,"zone":"北侧网球场","near":"C11","look":"tenServe","note":"北侧双扇门靠围网收起，混凝土接坡填补了原步道到场台之间的空隙。","lens":19,"station":[40.96326,12.71183,162.11]},{"k":"","id":"tenServe","name":"网球场发球区","ev":0.318,"zone":"北侧网球场","near":"C11","look":"tenServe","note":"场内白色网带向中间下垂，网线和球场外侧的菱形围网分别建模。","lens":30,"station":[41.90341,16.57422,8.47]},{"k":"","id":"netpost","name":"网柱绞盘与白色网带","ev":0.232,"zone":"北侧网球场","near":"C11","look":"tenServe","note":"近看球网端部的收边、绞盘、摇柄及钢索。网柱尺寸和灯位依球场尺度推定。","lens":35,"station":[43.66703,13.38767,277.31]},{"k":"C12","id":"miterJoint","name":"轩宇楼折角接缝","ev":0.468,"lens":26,"station":[18.0441,19.65375,34.53]},{"k":"C12","id":"C12_bay","name":"轩宇楼阳台","ev":0.378,"lens":30.18,"station":[16.77622,20.55665,324.94]},{"k":"C13","id":"C13_port","name":"玉临楼树下","ev":1.104,"lens":28.09,"station":[25.57975,20.22633,312.55]},{"k":"C14","id":"C14_bay","name":"九栋公寓","ev":0.382,"lens":44,"station":[31.99072,23.00713,28.89]},{"k":"C15","id":"linkBoya","name":"博雅楼三层连廊","ev":2.095,"lens":21.66,"station":[28.96605,26.93177,11.0]},{"k":"C15","id":"hallBoya","name":"博雅楼连廊门厅","ev":1.858,"lens":24.35,"station":[29.10046,25.89396,343.89]},{"k":"C15","id":"roomBoya","name":"博雅楼六床寝室示例","ev":1.456,"lens":20,"station":[29.09218,24.74766,1.71]},{"k":"C15","id":"boya","name":"博雅楼与体育馆","ev":0.664,"lens":24.8,"station":[33.84229,31.57992,287.82]},{"k":"D01","id":"gymRoad2","name":"体育馆南门","ev":0.276,"lens":24.1,"station":[30.85436,42.7845,335.66]},{"k":"D01","id":"indoor","name":"羽毛球场与钢桁架","ev":3.564,"lens":20,"station":[31.57291,36.22338,275.61]},{"k":"D01","id":"mezzanine","name":"夹层望向舞台","ev":4.33,"lens":37,"station":[27.31855,35.87854,90.45]},{"k":"D02","id":"pressFoot","name":"西看台与主席台","ev":0.883,"lens":34.7,"station":[29.10019,64.43496,296.87]},{"k":"D02","id":"pressStage","name":"升旗台与西看台","ev":0.357,"lens":39,"station":[29.52189,66.10555,305.51]},{"k":"D02","id":"pressField","name":"内场望向西侧","ev":0.704,"lens":31.2,"station":[31.02968,62.5335,275.77]},{"k":"D03","id":"arcPath","name":"北侧弧形看台","ev":0.43,"lens":34,"station":[29.40631,49.59546,54.43]},{"k":"","id":"oval","name":"田径场全景","ev":0.36,"zone":"田径场","near":"D02","look":"lanes","note":"八道跑道围绕双色草坪。西侧是带主席台的看台，北侧弯道后方是体育馆。","lens":24,"station":[36.38933,73.70266,321.17]},{"k":"","id":"goal","name":"门柱与方格网","ev":0.425,"zone":"田径场","near":"D02","look":"lanes","note":"门框两端立在端线，网绳沿支架向后下垂。相邻场地高差按原总图调整。","lens":27,"station":[32.03859,54.49194,327.65]},{"k":"","id":"turf","name":"草坪望向教学楼","ev":0.413,"zone":"田径场","near":"D02","look":"lanes","note":"置身草坪一侧，越过跑道可以看到东侧行道树和教学区。条纹的明暗参考球赛照片。","lens":33,"station":[31.52161,67.34257,36.99]},{"k":"","id":"lanes","name":"跑道直段与树荫","ev":0.247,"zone":"田径场","near":"D02","look":"lanes","note":"直道与弯道逐道连接。跑道总宽和直段按原工程保留，标线为视觉复原。","lens":32,"station":[34.90065,54.70798,178.39]},{"k":"D04","id":"D04_wide","name":"建设指挥部","ev":0.265,"lens":40,"station":[30.54128,86.18553,328.2]},{"k":"D04","id":"D04_front","name":"指挥部入口","ev":0.256,"lens":44,"station":[29.28265,83.42717,341.69]},{"k":"D04","id":"meeting","name":"指挥部会议室","ev":2.361,"lens":27,"station":[28.61169,80.25776,266.15]},{"k":"","id":"campusRoad","name":"从教学区望向空港大道","ev":0.381,"zone":"南侧街景","near":"B01","look":"","note":"沿空港大道向西看，教学楼群与校外街区隔路相望。校外楼宇、车辆及停车场用于补足周边环境，不计入 31 栋校园建筑。","lens":34,"station":[73.50649,78.5302,257.72]},{"k":"","id":"overview","name":"校园鸟瞰","ev":0.386,"zone":"空港校区","near":"B01","look":"","note":"31 个建筑单体按校园原坐标归位。切换到总平面可以查看教学区、实训区、运动场和生活区的相对位置。","lens":43.88}],"gate":[["B01_gate_00",0.0,0.007],["B01_gate_01",0.05,0.2306],["B01_gate_02",0.1,0.4542],["B01_gate_03",0.15,0.6778],["B01_gate_04",0.2,0.9014],["B01_gate_05",0.25,1.125],["B01_gate_06",0.3,1.3486],["B01_gate_07",0.35,1.5722],["B01_gate_08",0.4,1.7958],["B01_gate_09",0.45,2.0194],["B01_gate_10",0.5,2.243],["B01_gate_11",0.55,2.4666],["B01_gate_12",0.6,2.6902],["B01_gate_13",0.65,2.9138],["B01_gate_14",0.7,3.1374],["B01_gate_15",0.75,3.361],["B01_gate_16",0.8,3.5846],["B01_gate_17",0.85,3.8082],["B01_gate_18",0.9,4.0318],["B01_gate_19",0.95,4.2554],["B01_gate",1.0,4.479]],"looks":[{"id":"stoneS","pitch":0.54,"k":"B01","name":"南门前广场","note":"先看校名石与花池，向两侧转动可对照门房、伸缩门和访客通道。","ev":0.22,"bearing":1.867,"height":1.68},{"id":"gateWindow","pitch":-3.41,"k":"B01","name":"南门值班室","note":"站在值班室两张办公桌之间，透过玻璃观察门外的伸缩门和门廊。转身可以看到储物柜。","ev":1.933,"bearing":224.089,"height":1.49},{"id":"axisEye","pitch":5.01,"k":"","name":"南门中轴 · 希望之瞳","note":"从校名石后面看红色雕塑和金色球体。转向道路两侧，比较棕榈、路灯与护栏的间距。","ev":0.44,"bearing":359.537,"height":1.59},{"id":"magicCube","pitch":10.01,"k":"","name":"慧智园 · 智慧魔方","note":"顺着台阶望向蓝金色雕塑。转向两侧，可以看到廊架如何围合这片园地。","ev":0.458,"bearing":358.655,"height":1.59},{"id":"galleryWood","pitch":0.9,"k":"","name":"慧智园 · 廊架下","note":"沿长凳看廊下的展板和木构节点。题材取自校园风景，版面和配图由模型重新制作。","ev":1.615,"bearing":304.225,"height":1.59},{"id":"passLook","pitch":-1.44,"k":"A07","name":"上善楼二层通廊","note":"沿顶灯方向看向通廊尽端，回头可见南侧外廊。近看门框、护墙条和踢脚收边。","ev":1.544,"bearing":355.493,"height":1.64},{"id":"classroom","pitch":-1.57,"k":"A07","name":"上善楼 · 教室后排","note":"从课桌之间看讲台、投影幕和黑板。抬头能看到吊扇与灯管的排布。教室布置为同类空间推定。","ev":3.446,"bearing":233.676,"height":1.59},{"id":"sunroof","pitch":35.44,"k":"B02b","name":"行政楼门廊","note":"抬头看采光井上方的玻璃罩，转向台阶一侧可看见入口平台、扶手和花池的高差。","ev":1.081,"bearing":312.889,"height":1.74},{"id":"libDoor","pitch":9.84,"k":"B02a","name":"图书馆北门","note":"从人行横道一侧望向图书馆门廊。向右转，沿阶梯看校园路与坡上步道的接驳。","ev":1.927,"bearing":184.645,"height":1.9},{"id":"libraryReturn","pitch":-2.05,"k":"B02a","name":"图书馆 · 借阅大厅","note":"面对门禁和玻璃门，顺着服务台转身看向书架和阅览区。","ev":1.781,"bearing":347.399,"height":1.59},{"id":"studyRoom","pitch":-0.94,"k":"B02a","name":"图书馆 · 阅览区","note":"从阅览桌旁望向书架。转到窗边，观察书本、桌面和窗框的光影。家具与书架按模型空间推定。","ev":2.868,"bearing":78.647,"height":1.57},{"id":"stoneInk","pitch":-14.81,"k":"","name":"图书馆 · 红字石刻","note":"从矮篱外侧看凿入石面的红色笔画，向右转可看见红砖前庭。石头的位置沿用原工程，槽深按照片推定。","ev":2.475,"bearing":164.594,"height":1.54},{"id":"pondFoot","pitch":4.33,"k":"","name":"图书馆北侧 · 塘边","note":"越过池面望向图书馆。低头能看到岸石和浮叶，转身是坡上的树丛。岸边植物种类及花期为推定。","ev":0.895,"bearing":191.261,"height":1.73},{"id":"feimengHall","pitch":9.21,"k":"","name":"飞梦亭前","note":"沿石阶看亭子的柱联和翘角，向树荫一侧转动能近看榕树的枝干和气根。","ev":1.374,"bearing":333.6,"height":1.59},{"id":"lake","pitch":0.57,"k":"","name":"飞梦湖畔","note":"从岸边看水面和实训大楼的倒影。转向近岸可见水草，水禽的数量和位置按画面布置。","ev":0.443,"bearing":61.519,"height":1.66},{"id":"windowLight","pitch":6.2,"k":"B03","name":"实训大楼挑空门厅","note":"沿二层栏杆转一周，查看拱窗上方的弧形收口、内廊与窗下的座椅。","ev":1.694,"bearing":140.051,"height":1.71},{"id":"corridorView","pitch":-1.0,"k":"B03","name":"实训大楼北连廊","note":"从两侧的玻璃护栏向外看，可对照中庭窗格和院墙。走廊两端均设有门。","ev":2.299,"bearing":19.985,"height":1.6},{"id":"eastAtrium","pitch":20.09,"k":"B04","name":"实训东区拱门","note":"从树荫下看红砖拱券、拱下通道和上层连廊，转身可以看到两侧绿篱与校园路。","ev":0.866,"bearing":336.244,"height":1.82},{"id":"eastLab","pitch":-1.32,"k":"B04","name":"实训楼东区 · 机房","note":"在机位后排看屏幕、座椅与讲台。抬头查看灯具与吊扇的位置。室内布置参考同类教学场景。","ev":2.458,"bearing":88.294,"height":1.64},{"id":"hallView","pitch":11.53,"k":"C01","name":"食堂二层餐厅","note":"向上看天窗、钢架与吊扇之间的间距，转向取餐窗口一侧，再低头看餐桌之间的通道。","ev":2.799,"bearing":344.196,"height":1.56},{"id":"dinner","pitch":-0.06,"k":"C01","name":"食堂 · 餐厅过道","note":"从取餐区望向餐桌和楼梯。抬头看顶面灯带和吊顶转折，低头能比较不同区域的地面反光。","ev":2.496,"bearing":0.52,"height":1.56},{"id":"collegeLab","pitch":-2.11,"k":"C02","name":"商学院 · 分组实训室","note":"站在相邻圆桌之间看屏幕、座椅和前方大屏。模型中的显示器可以收起，环视展示展开状态。","ev":2.29,"bearing":66.076,"height":1.59},{"id":"nurse","pitch":-1.05,"k":"C04b","name":"校医室 · 候诊区","note":"沿走廊看候诊椅、门牌、接待窗口和顶面管线。这处为推定布置，无法据此确定真实诊室位置。","ev":2.957,"bearing":358.72,"height":1.56},{"id":"bikeAisle","pitch":-2.76,"k":"","name":"俊逸园 · 共享单车停车带","note":"沿路缘看车轮和停车线。站位就在停放区一侧，车数及车身式样按场地估算。","ev":0.914,"bearing":330.869,"height":1.61},{"id":"balconyEast","pitch":-14.21,"k":"C05","name":"俊逸园内院阳台","note":"从向阳面看内院。低头能看到扶手和空调外机，转过身可以近看门连窗与晾衣杆。","ev":1.523,"bearing":190.307,"height":1.59},{"id":"coveredBridge","pitch":-2.45,"k":"C07","name":"逸群园 · 跨院连廊","note":"从栏杆间顺着桥面望过去。转身看另一侧的阳台，低头可以辨认梁板和庭院的高差。","ev":1.001,"bearing":0.443,"height":1.47},{"id":"roomXiuya","pitch":-3.59,"k":"C09","name":"秀雅园 · 寝室示例","note":"沿中间过道观察床梯、书桌、储物柜和窗外庭院。六床布局借用同校公开生活照作尺度参考。","ev":1.456,"bearing":178.29,"height":1.59},{"id":"drainEast","pitch":-0.52,"k":"C10","name":"秀雅园 · 东侧坡道","note":"从柱脚沿落水管向上看。首层窗台退入柱间，楼上保留凸窗与外机托板。","ev":1.418,"bearing":296.91,"height":1.42},{"id":"C13_port","pitch":7.91,"k":"C13","name":"玉临楼树下","note":"从树下步道看首层窗台、阳台栏杆与入口台阶。转向两端可查看门前平台与草坡的关系。","ev":1.104,"bearing":312.555,"height":1.59},{"id":"volleyC","pitch":4.95,"k":"","name":"露天排球场","note":"白色网带沿球网略微下垂，两根标志杆高出网顶。转到后面可以看到篮球架和看台。","ev":0.376,"bearing":296.109,"height":1.65},{"id":"tenServe","pitch":-1.37,"k":"","name":"北侧网球场","note":"站在蓝色球场里，顺着白色网带看向相邻场地。两处围网开口分别接山坡阶梯和北侧步道。","ev":0.318,"bearing":8.474,"height":1.65},{"id":"linkBoya","pitch":-1.95,"k":"C15","name":"博雅楼三层连廊","note":"两侧是通高中庭，顺着扶手看向两翼门厅。入口前的浅坡衔接两侧略有高差的楼板。","ev":2.095,"bearing":11.0,"height":1.57},{"id":"roomBoya","pitch":-3.59,"k":"C15","name":"博雅楼 · 寝室示例","note":"从床铺之间转向窗外，对照邻楼和绿化。床位、家具和窗口位置都是建模推定。","ev":1.456,"bearing":1.71,"height":1.59},{"id":"indoor","pitch":4.23,"k":"D01","name":"体育馆 · 羽毛球场","note":"站在球场内部看球网、夹层、舞台和屋架。环视展示羽毛球布场，单体另有篮球布场。","ev":3.564,"bearing":275.61,"height":1.55},{"id":"pressFoot","pitch":5.05,"k":"D02","name":"田径场 · 西看台","note":"正前方是主席台和两侧梯道。低头可见红色铺面和跑道，靠外侧的排水构造是按高差推定的。","ev":0.883,"bearing":296.867,"height":1.7},{"id":"arcPath","pitch":1.17,"k":"D03","name":"北看台弯道","note":"顺着弯道观察蓝色看台的分段、通道与栏杆。体育馆在看台后方。","ev":0.43,"bearing":54.432,"height":1.66},{"id":"lanes","pitch":4.39,"k":"","name":"田径场 · 直道","note":"沿着跑道标线看向弯道，转身对照树荫、草坪和看台的相对位置。","ev":0.247,"bearing":178.39,"height":1.57},{"id":"meeting","pitch":-2.36,"k":"D04","name":"校区建设指挥部 · 会议室","note":"从长桌一端观察座椅、图板和门窗。图板使用模型俯视图，房间与家具为推定布置。","ev":2.361,"bearing":266.154,"height":1.63}],"layouts":true}</script>
+<script>'use strict';
+const by=id=>document.getElementById(id);
+const data=JSON.parse(by('contents').textContent);
+const {models,scenes,zones,looks}=data;
+const hasDusk=id=>Number.isFinite(data.dusk?.[id]);
+const evLabel=value=>(value>=0?'+':'')+Number(value.toFixed(3));
+const isPhotoMode=()=>state.mode==='tour'||state.mode==='look';
+const stop=id=>scenes.find(s=>s.id===id);
+const relevantLook=k=>{
+ if(isPhotoMode()){
+  const match=looks.find(s=>s.id===state.id)||looks.find(s=>s.id===stop(state.id)?.look);
+  if(match||!k)return match;
+ }
+ return looks.find(s=>s.k===k);
+};
+const layouts={
+ D01_inside:['D01_inside_basket','篮球场','羽毛球场','体育馆换场','同一相机下切换两种场地布置。打开体育馆单体，在 D01_Gymnasium 的自定义属性中切换 P12_篮球布场。'],
+ C02_pc:['C02_fold','收起屏幕','展开屏幕','实训桌收屏','拖动中线对照小组讨论与电脑实训布置。选择 C02_BusinessCollege，在自定义属性中切换 P12_收起屏幕。']
+};
+let design=null;
+const one=k=>models.find(x=>x.k===k);
+const icon=id=>'<svg class="ic" aria-hidden="true"><use href="#'+id+'"/></svg>';
+const view=by('view'),scrub=by('scrub'),range=by('range'),box=by('list');
+const pad=i=>String(i).padStart(2,'0');
+const artfile=id=>id+(data.compact&&!data.jpegs.includes(id)?'.avif':'.jpg');
+const pic=id=>'预览/'+artfile(id);
+const thumb=id=>'预览/缩略图/'+id+'.jpg';
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+const state={mode:'tour',k:'B01',shot:'hero',id:'gateS',filter:'',query:'',comparison:false,mix:46,zoom:1,x:0,y:0,visible:[],large:false,frame:0};
+let sequence=0,waitTimer=0,toastTimer=0,lastFocus=null,drag=null;
+function badge(el,yes){if(yes)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current')}
+function toast(text){
+ clearTimeout(toastTimer);by('toast').textContent=text;
+ toastTimer=setTimeout(()=>by('toast').textContent='',2250);
+}
+function clearFilter(){
+ state.filter='';state.query='';by('query').value='';
+}
+function change(path,reset=false){
+ if(reset)clearFilter();
+ if(location.hash==='#'+path)loadHash();
+ else location.hash=path;
+}
+function gotoModel(k,shot='hero',reset=true){change('model/'+k+'/'+shot,reset)}
+function goList(k){
+ if(isPhotoMode())change(state.mode+'/'+k+(state.dusk&&hasDusk(k)?'/dusk':''));
+ else if(state.mode==='map')change('map/'+k);
+ else gotoModel(k,state.shot==='pair'?'pair':'hero',false);
+}
+function nav(mode){
+ const place=stop(state.id);
+ const k=state.k||place?.near||'B01';
+ if(mode==='backToCamera'&&state.station){change(state.station.mode+'/'+state.station.sc.id+(state.station.dusk?'/dusk':''),true);return}
+ if(mode==='map'&&isPhotoMode()&&place?.station){
+  change('map/'+k+'/'+(state.mode==='look'?'r-':state.dusk?'d-':'s-')+state.id,true);return
+ }
+ if(mode==='tour'){
+  const sc=state.mode==='look'?scenes.find(s=>s.id===state.id):scenes.find(s=>s.k===k);change('tour/'+(sc||scenes[0]).id,true);
+ }else if(mode==='look'&&looks.length){
+  const sc=relevantLook(state.k)||looks[0];change('look/'+sc.id,true);
+ }else if(mode==='model')gotoModel(k);
+ else change('map/'+k,true);
+}
+function loadHash(){
+ let [mode,k,shot]=location.hash.slice(1).split('/');
+ if(!['tour','model','map','look'].includes(mode)||(mode==='look'&&!looks.length)){mode='tour';k='gateS'}
+ if(mode!==state.mode)clearFilter();
+ const prev=state.mode,last=state.k,priorId=state.id,priorDusk=state.dusk;
+ state.mode=mode;
+ state.station=null;state.dusk=false;
+ if(mode==='map'&&/^[srd]-/.test(shot||'')){
+  const sc=stop(shot.slice(2));
+  if(sc?.station&&(sc.k||sc.near)===k)state.station={sc,mode:shot[0]==='r'?'look':'tour',dusk:shot[0]==='d'&&hasDusk(sc.id)};
+ }
+ if(isPhotoMode()){
+  const group=mode==='look'?looks:scenes;
+  const scene=group.find(s=>s.id===k)||group[0];
+  state.id=scene.id;state.k=scene.k;state.shot='';
+  state.dusk=mode==='tour'&&shot==='dusk'&&scene.id===k&&hasDusk(k);
+ }else{
+  const model=one(k)||models[0];
+  state.k=model.k;state.shot=model.shots.some(v=>v.key===shot)||shot==='pair'?shot:'hero';
+  if(state.shot===model.feature)state.shot='pair';
+ }
+ const stay=prev==='map'&&state.mode==='map'&&last!==state.k;
+ const relight=prev==='tour'&&mode==='tour'&&priorId===state.id&&priorDusk!==state.dusk;
+ page(stay,relight);
+ if(!state.large&&!stay&&view.getBoundingClientRect().top<-36)by('focus').scrollIntoView({block:'start'});
+}
+function filterList(){
+ const tour=isPhotoMode(),around=state.mode==='look',list=around?looks:scenes;
+ const q=state.query.toLowerCase().trim();
+ const k=tour?state.id:state.k;
+ const rows=(tour?list:models).filter(s=>{
+  const aliases=tour?(data.evidence.aliases[s.id]||[]).join(' '):'';
+  const match=(s.k+' '+s.name+' '+aliases+' '+(tour&&!around&&hasDusk(s.id)?'黄昏 日景 ':'')+(tour?stop(s.id)?.zone||'':'')+' '+(one(s.k)?.official_name||'')+' '+(one(s.k)?.group||'')).toLowerCase().includes(q);
+  return (!state.filter||s.k[0]===state.filter)&&match;
+ });
+ state.visible=rows.map(s=>tour?s.id:s.k);
+ by('size').textContent=rows.length+(tour?' 个机位':' 个模型');
+ by('listTitle').textContent=around?'环视地点':tour?'漫览目录':'建筑目录';
+ by('filter').hidden=tour;
+ by('filter').innerHTML=['',...Object.keys(zones)].map(v=>'<button data-filter="'+v+'" title="'+(zones[v]||'全部')+'" '+(state.filter===v?'aria-current="true"':'')+'>'+(v?(v+' '+zones[v].replace('公共建筑','公共').replace('生活与教学','生活').replace('体育与配套','体育').replace('教学楼','教学')):'全部')+'</button>').join('');
+ box.innerHTML=rows.map(s=>{
+  const id=tour?s.id:s.k;
+  const image=tour?'site_'+id:id+'_hero';
+  const caption=tour?pad(list.indexOf(s)+1)+'　'+(s.k||stop(s.id)?.zone||'校园')+(!around&&hasDusk(id)?' · 黄昏':''):id+'　'+zones[id[0]];
+  return '<button data-id="'+id+'" class="item" '+(k===id?'aria-current="true"':'')+'><img src="'+thumb(image)+'" alt=""><span><span class="code">'+caption+'</span><strong>'+safe(s.name)+'</strong></span></button>';
+ }).join('')||'<p class="empty">未找到匹配项。<br>试试楼名或文件编号。</p>';
+ const idx=state.visible.indexOf(k);
+ by('count').textContent=(idx<0?'—':pad(idx+1))+' / '+pad(rows.length);
+ by('prev').disabled=by('next').disabled=rows.length<1||(rows.length===1&&idx===0);
+ if(state.mode==='map'){
+  for(const pin of by('pins').children){
+   pin.hidden=!state.visible.includes(pin.dataset.k);
+   badge(pin,pin.dataset.k===state.k);
+  }
+ }
+}
+function reveal(){
+ const current=box.querySelector('[aria-current]');
+ if(!current||matchMedia('(max-width:920px)').matches)return;
+ const a=current.getBoundingClientRect(),b=box.getBoundingClientRect();
+ if(a.top<b.top+3)box.scrollTop+=a.top-b.top-8;
+ if(a.bottom>b.bottom-3)box.scrollTop+=a.bottom-b.bottom+8;
+}
+function step(d){
+ const rows=state.visible,n=rows.length;
+ if(!n)return;
+ const i=rows.indexOf(isPhotoMode()?state.id:state.k);
+ goList(rows[i<0?(d>0?0:n-1):(i+d+n)%n]);
+}
+function setupPins(){
+ by('pins').innerHTML=models.map(m=>'<button class="pin" data-k="'+m.k+'" style="--px:'+m.pos[0]+'%;--py:'+m.pos[1]+'%" title="'+safe(m.name)+'" aria-label="'+safe(m.k+' '+m.name)+'">'+m.k+'</button>').join('');
+}
+const room=by('room'),cube=by('cube');
+const sides={front:'rotateY(0deg)',right:'rotateY(-90deg)',back:'rotateY(180deg)',left:'rotateY(90deg)',top:'rotateX(-90deg)',bottom:'rotateX(90deg)'};
+const around={yaw:0,pitch:0,homePitch:0,bearing:0,f:1};
+function turn(yaw,pitch){
+ around.yaw=(yaw+7200)%360;
+ around.pitch=Math.max(-90,Math.min(90,pitch));
+ by('lookHelp').hidden=true;
+ aim();
+}
+function aim(){
+ if(state.mode!=='look')return;
+ const w=view.clientWidth,h=view.clientHeight;
+ const f=Math.max(w,.965*h)*.566*state.zoom;
+ around.f=f;
+ room.style.perspective=f+'px';
+ cube.style.transform='translateZ('+f+'px) rotateX('+around.pitch+'deg) rotateY('+around.yaw+'deg)';
+ const facing=(Math.round(around.bearing+around.yaw)+360)%360;
+ const word=['北','东北','东','东南','南','西南','西','西北'][Math.round(facing/45)%8];
+ by('needle').style.transform='rotate('+(-facing)+'deg)';
+ by('azimuth').textContent=word+'　'+facing+'°';
+ by('zoomOut').disabled=state.zoom<=.78;
+ by('zoomIn').disabled=state.zoom>=3.5;
+ by('zoomHome').disabled=Math.abs(state.zoom-1)<.001&&around.yaw===0&&around.pitch===around.homePitch;
+}
+function home(){
+ if(state.mode==='look'){state.zoom=1;turn(0,around.homePitch)}
+ else zoom(1);
+}
+function roomMode(yes){
+ by('surface').hidden=yes;
+ room.hidden=by('bearing').hidden=by('lookHelp').hidden=!yes;
+ view.classList.toggle('looking',yes);
+ by('zoomHome').title=yes?'回到初始方向':'恢复全图';
+ by('zoomHome').setAttribute('aria-label',by('zoomHome').title);
+ if(!yes){
+   cube.replaceChildren();
+   delete cube.dataset.loaded;
+ }
+}
+function panorama(item){
+ const token=++sequence;
+ clearTimeout(waitTimer);drag=null;
+ by('wait').hidden=by('fail').hidden=true;
+ waitTimer=setTimeout(()=>{if(token===sequence)by('wait').hidden=false},270);
+ by('lookHelp').hidden=false;
+ view.classList.remove('drag','zoom','pure');
+ state.zoom=1;state.x=state.y=0;
+ around.bearing=item.bearing;around.homePitch=item.pitch||0;around.pitch=around.homePitch;around.yaw=0;
+ cube.style.visibility='hidden';
+ delete cube.dataset.loaded;
+ cube.replaceChildren();
+ aim();
+ room.setAttribute('aria-label',item.name+'。拖动或用 W、A、S、D 环视，0 键复位。');
+ const pics=Object.entries(sides).map(([id,rot])=>{
+   const el=document.createElement('img');
+   el.alt='';el.draggable=false;
+   el.dataset.side=id;
+   el.style.setProperty('--rot',rot);
+   el.src=pic('环视/'+item.id+'_'+id);
+   return el;
+ });
+ Promise.all(pics.map(im=>im.decode())).then(()=>{
+   if(token!==sequence)return;
+   cube.replaceChildren(...pics);cube.style.visibility='visible';
+   cube.dataset.loaded=item.id;
+   aim();
+ }).catch(()=>{if(token===sequence)by('fail').hidden=false}).finally(()=>{
+   if(token===sequence){clearTimeout(waitTimer);by('wait').hidden=true}
+ });
+}
+function fitPan(){
+ if(state.mode==='look'){aim();return}
+ const w=view.clientWidth,h=view.clientHeight,z=state.zoom;
+ const clip=(f,limit)=>Math.min(limit,Math.max(-limit,f));
+ state.x=clip(state.x,w*(z-1)/2);state.y=clip(state.y,h*(z-1)/2);
+ view.style.setProperty('--x',state.x+'px');
+ view.style.setProperty('--y',state.y+'px');
+ view.style.setProperty('--zoom',z);
+ view.classList.toggle('zoom',z>1);
+ by('zoomOut').disabled=by('zoomHome').disabled=z<=1;
+ by('zoomIn').disabled=z>=6;
+ if(state.comparison)setMix(state.mix);
+}
+function zoom(t,clientX,clientY){
+ if(state.mode==='look'){
+   state.zoom=Math.max(.78,Math.min(3.5,t));
+   aim();return;
+ }
+ const r=view.getBoundingClientRect(),a=state.zoom;
+ const x=clientX===undefined?0:clientX-r.left-r.width/2;
+ const y=clientY===undefined?0:clientY-r.top-r.height/2;
+ state.zoom=Math.max(1,Math.min(6,t));
+ state.x=x+(state.x-x)*state.zoom/a;state.y=y+(state.y-y)*state.zoom/a;
+ fitPan();
+}
+function centerOn(k){
+ const m=state.station?{pos:state.station.sc.station}:one(k);
+ if(!m)return;
+ state.x=(.5-m.pos[0]/100)*view.clientWidth*state.zoom;
+ state.y=(.5-m.pos[1]/100)*view.clientHeight*state.zoom;
+ fitPan();
+}
+function setMix(n){
+ state.mix=Math.max(0,Math.min(100,Math.round(n)));
+ range.value=state.mix;
+ const cut=state.mix;
+ const old=cut===0?0:cut===100?100:50+(cut-50-state.x*100/Math.max(1,view.clientWidth))/state.zoom;
+ view.style.setProperty('--cut',cut+'%');
+ view.style.setProperty('--old',old+'%');
+ view.classList.toggle('pure',cut===0||cut===100);
+ scrub.querySelector('.left').hidden=cut<22;
+ scrub.querySelector('.right').hidden=cut>78;
+ document.querySelectorAll('[data-mix]').forEach(b=>badge(b,+b.dataset.mix===(cut>0&&cut<100?50:cut)));
+ range.setAttribute('aria-valuetext',(design?.[1]||'原版')+' '+cut+'%，'+(design?.[2]||'精修版')+' '+(100-cut)+'%');
+}
+const gateRange=by('opening');
+function gatePosition(i,redraw){
+ const row=data.gate[i];
+ if(!row||by('gateControl').hidden)return;
+ const [frame,alpha,gap]=row;
+ gateRange.value=i;
+ const label='P09_Open　'+alpha.toFixed(2)+'　·　间距 '+gap.toFixed(3)+' 米';
+ by('gateReadout').textContent=label;
+ gateRange.setAttribute('aria-valuetext','开启 '+Math.round(alpha*100)+'%，机头到花池 '+gap.toFixed(3)+' 米');
+ badge(by('extend'),i===0);badge(by('park'),i===data.gate.length-1);
+ if(redraw)imageAt(frame,null,'南门 · 西侧伸缩门 · '+label,true);
+}
+gateRange.oninput=()=>gatePosition(+gateRange.value,true);
+by('extend').onclick=()=>gatePosition(0,true);
+by('park').onclick=()=>gatePosition(data.gate.length-1,true);
+function imageAt(after,before,description,hold=false){
+ const token=++sequence;
+ clearTimeout(waitTimer);
+ delete by('surface').dataset.loaded;
+ delete by('surface').dataset.partner;
+ if(!before)by('before').hidden=true;
+ by('fail').hidden=by('wait').hidden=true;
+ if(!hold)by('surface').style.visibility='hidden';
+ waitTimer=setTimeout(()=>{if(token===sequence)by('wait').hidden=false},270);
+ const list=[after,...(before?[before]:[])];
+ const ready=list.map(source=>{
+  const img=new Image();
+  img.src=pic(source);return img.decode().then(()=>img);
+ });
+ return Promise.all(ready).then(loaded=>{
+   if(token!==sequence)return;
+   by('after').src=loaded[0].src;
+   by('after').alt=(design?design[2]+' · ':'')+description;
+   by('before').hidden=!before;
+   if(before){by('before').src=loaded[1].src;by('before').alt=(design?.[1]||'原版')+' · '+description}
+   else by('before').removeAttribute('src');
+   by('surface').style.visibility='visible';
+   by('surface').dataset.partner=before||'';
+   by('surface').dataset.loaded=after;
+ }).catch(()=>{if(token===sequence)by('fail').hidden=false}).finally(()=>{
+   if(token===sequence){clearTimeout(waitTimer);by('wait').hidden=true}
+ });
+}
+function button(action,title,svg,primary=false){
+ return '<button data-go="'+action+'" class="'+(primary?'action':'')+'">'+icon(svg)+title+'</button>';
+}
+function sourceInfo(key) {
+ const refs=data.evidence,card=refs?.notes[key];
+ const link=by('basis'),dialog=by('sources');
+ if(dialog.open)dialog.close();
+ link.hidden=!card;
+ if(!card)return;
+ link.dataset.source=key;
+ link.onclick=()=>{
+   by('basisTitle').textContent=card.title;
+   by('evidence').textContent=card.basis;
+   by('assumed').textContent=card.limits;
+   by('originals').replaceChildren(...card.refs.map(s=>{
+    const [label,url]=refs.links[s],a=document.createElement('a');
+    a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+    a.textContent=label;return a;
+   }));
+   dialog.showModal();dialog.scrollTop=0;
+ };
+}
+by('dismissSources').onclick=()=>by('sources').close();
+function page(stay=false,relight=false){
+ resetPointers();
+ const {mode,k,shot,id}=state;
+ const t=isPhotoMode(),look=mode==='look',map=mode==='map',model=mode==='model';
+ const m=one(k),sc=(look?looks:scenes).find(s=>s.id===id);
+ const v=model?(shot==='pair'?m.feature:shot):null;
+ const a=model?m.shots.find(s=>s.key===v):null;
+ design=model&&data.layouts?layouts[k+'_'+v]||null:null;
+ const toggle=by('twilight');
+ toggle.hidden=mode!=='tour'||!hasDusk(id);
+ toggle.setAttribute('aria-pressed',String(state.dusk));
+ toggle.querySelector('span').textContent=state.dusk?'关闭对照':'黄昏对照';
+ toggle.onclick=()=>{
+  ++sequence;
+  delete by('surface').dataset.loaded;
+  delete by('surface').dataset.partner;
+  if(state.dusk){
+   by('before').hidden=scrub.hidden=by('compareBar').hidden=true;
+   by('before').removeAttribute('src');
+  }
+  change('tour/'+id+(state.dusk?'':'/dusk'));
+ };
+ if(state.dusk)design=['dusk_'+id,'黄昏','日景','日景与黄昏',
+   '拖动中线比较同一机位的光照。左侧为黄昏，右侧为日景。两张图分别调整曝光，灯光效果按模型模拟。'];
+ const pair=Boolean(design)||(model&&['pair','hero'].includes(shot)&&!m.demo);
+ const [left,right]=design?design.slice(1,3):['原版','精修版'];
+ scrub.querySelector('.left').textContent=document.querySelector('[data-mix="100"]').textContent=left;
+ scrub.querySelector('.right').textContent=document.querySelector('[data-mix="0"]').textContent=right;
+ range.setAttribute('aria-label',left+'所占比例');
+ const point=t?stop(id):null;
+ const district=point?.zone||'校园';
+ const marker=by('station');
+ marker.hidden=!state.station;
+ if(state.station){
+  const [px,py,az]=state.station.sc.station;
+  marker.style.setProperty('--px',px+'%');marker.style.setProperty('--py',py+'%');
+  marker.style.setProperty('--az',az+'deg');
+  marker.setAttribute('aria-label',state.station.sc.name+'，镜头初始朝向 '+Math.round(az)%360+'°');
+ }
+ const title=t?sc.name:map?'校园总平面':m.name;
+ document.title=title+' · 空港校区建筑图册';
+ by('title').textContent=title;
+ by('index').textContent=look?'360° 环视　/　'+(k||district):t?'空港校区　/　'+(k||district):map?'总览　/　31 栋建筑':k+'　/　'+m.group;
+ by('sceneTitle').textContent=title+(state.dusk?'　·　日景与黄昏':model?'　·　'+a.name:map?'　·　'+m.name:'');
+ document.querySelectorAll('[data-mode]').forEach(b=>badge(b,b.dataset.mode===mode));
+ by('compass').hidden=by('scale').hidden=by('pins').hidden=!map;
+ state.comparison=pair;
+ roomMode(look);
+ scrub.hidden=by('compareBar').hidden=!pair;
+ by('pairTitle').textContent=pair?(design?.[3]||a.name)+'　·　同机位':'';
+ const isGate=model&&k==='B01'&&v==='gate'&&data.gate.length>1;
+ by('gateControl').hidden=!isGate;
+ if(isGate){gateRange.max=data.gate.length-1;gatePosition(data.gate.length-1,false)}
+ by('modes').hidden=!model;
+ by('modes').innerHTML=model?[['hero','全景对照'],['pair','局部对照'],
+   ...m.shots.filter(s=>s.key!==m.feature&&s.key!=='hero'&&s.key!=='alt').map(s=>[s.key,layouts[k+'_'+s.key]?.[3]||s.name]),['alt','背面与屋顶']
+ ].map(([s,name])=>'<button data-shot="'+s+'" '+(shot===s?'aria-current="true"':'')+'>'+(['hero','pair'].includes(s)||layouts[k+'_'+s]?icon('pair'):'')+name+'</button>').join(''):'';
+ const individual=model||(map&&!state.station);
+ const asset=individual?m.file:'配套/校园合览.blend';
+ const site=state.station?.sc||point;
+ sourceInfo(site?data.evidence?.sites[site.id]:map?data.evidence?.sites.siteplan:(data.evidence?.detail[k+'_'+v]||data.evidence?.models[k]));
+ const cameraName=model?a.cam:site?'P11 · '+pad(scenes.indexOf(site)+1)+'  '+site.name:map?'P11 · '+pad(scenes.length+1)+'  建筑分布':'';
+ by('cameraLabel').textContent=model?'单体相机':'合览相机';
+ by('cameraRow').hidden=!cameraName;
+ by('cameraName').textContent=cameraName;
+ by('filename').textContent=asset;
+ by('fileLabel').textContent=individual?'单体文件':'合览文件';
+ const ev=model?a.ev:map?null:sc.ev;
+ const exposure=state.dusk?'　/　黄昏 '+evLabel(data.dusk[id])+' EV · 日景 '+evLabel(ev)+' EV':
+   ev!=null?'　/　曝光 '+evLabel(ev):'';
+ by('where').textContent=map?k+'　'+m.name:t?(m?m.name:district)+exposure:(design?.[3]||a.name)+exposure;
+ by('note').textContent=map?'点选编号定位建筑。放大后可以拖动地图，双击编号可直接查看单体。':design?design[4]:point?.note||m?.note||'';
+ if(isGate)by('note').textContent='拖动滑块，查看西侧门各个开合位置的模型渲染。间距按机头外缘到中央花池计算。在 Blender 选中 SG_Gate_West，调节形态键 P09_Open。东侧门可单独控制。';
+ by('jump').innerHTML=(model?button('map','在地图定位','pin')+(scenes.some(s=>s.k===k)?button('tour','校园视角','arrow',true):''):
+   !m?button('map',point?.station?'定位机位':'查看总平面','pin',true):button('model','查看单体对照','pair',true));
+ if(look){
+   by('where').textContent=(m?.name||district)+'　/　视点高 '+sc.height.toFixed(2)+' 米'+exposure;
+   by('note').textContent=sc.note;
+   by('jump').innerHTML=button('tour','同机位照片','arrow')+(m?button('model','查看单体对照','pair',true):button('map','定位机位','pin',true));
+ }else if(t&&relevantLook(k)){
+   by('jump').insertAdjacentHTML('afterbegin',button('look','360° 环视','globe'));
+ }
+ if(t&&m&&point?.station)by('jump').insertAdjacentHTML('beforeend',button('map','定位机位','pin'));
+ if(state.station){
+   const viewSite=state.station.sc;
+   by('where').textContent='镜头位置　/　'+viewSite.name;
+   by('note').textContent='橙色圆点标记相机位置，箭头指向镜头初始方向。点选建筑编号可切换到楼栋定位。';
+   by('jump').innerHTML=button('backToCamera',state.station.mode==='look'?'返回环视':state.station.dusk?'返回对照':'返回照片','arrow',true)+button('model','查看 '+m.k,'pair');
+ }
+ const stats=state.station?[['合览机位',pad(scenes.indexOf(site)+1),'号'],['起始朝向',Number(site.station[2].toFixed(1))%360,'°'],['焦距',site.lens,'mm'],[state.station.dusk?'黄昏曝光':'曝光',Number((state.station.dusk?data.dusk[site.id]:site.ev).toFixed(3)),'EV']]:m?[...m.stats,['单体机位',m.cameras,'个']]:[['单体模型',models.length,'个'],['校园机位',scenes.length+1,'个'],['单体机位',models.reduce((n,m)=>n+m.cameras,0),'个'],['同机位对照',models.length*2,'组']];
+ by('stats').innerHTML=stats.map(([s,n,u])=>'<div><span>'+s+'</span><strong>'+n+'<small>'+u+'</small></strong></div>').join('');
+ if(look)panorama(sc);
+ else if(!stay){
+   if(relight)fitPan();else zoom(1);
+   if(pair)setMix(design?50:46);
+   let after=map?'site_siteplan':t?'site_'+id:k+'_'+v;
+   let before=design?design[0]:pair?k+'_'+(shot==='hero'?'before':'close0'):null;
+   delete by('surface').dataset.loaded;
+   const visibleDay=relight&&by('surface').style.visibility==='visible'&&by('after').getAttribute('src')?.endsWith('/'+artfile(after));
+   imageAt(after,before,title+(model?' · '+a.name:''),visibleDay);
+   if(state.station){zoom(view.clientWidth<690?3.2:2.15);centerOn(k)}
+   else if(map&&view.clientWidth<690){zoom(1.84);centerOn(k)}
+ }else if(state.zoom>1.1)centerOn(k);
+ filterList();reveal();
+}
+function wide(yes){
+ if(yes===state.large)return;
+ resetPointers();
+ state.large=yes;
+ const frame=by('frame');
+ if(yes){lastFocus=document.activeElement;document.body.appendChild(frame)}
+ else by('focus').insertBefore(frame,by('modes'));
+ document.body.classList.toggle('wide',yes);
+ by('attributes').hidden=!yes;
+ by('large').innerHTML=icon(yes?'reduce':'expand');
+ by('large').title=yes?'退出大图':'大图查看';
+ by('large').setAttribute('aria-label',by('large').title);
+ document.querySelectorAll('header,main').forEach(el=>el.inert=yes);
+ if(yes)by('close').focus({preventScroll:true});
+ else if(lastFocus)lastFocus.focus({preventScroll:true});
+ if(state.mode==='look')aim();else zoom(1);
+}
+async function copyValue(value,type){
+ try{await navigator.clipboard.writeText(value);toast('已复制'+type)}
+ catch{by('copyTitle').textContent='复制'+type;by('filepath').value=value;by('copyDialog').showModal();by('filepath').select()}
+}
+function copy(){return copyValue(by('filename').textContent,'模型文件名');}
+by('about').onclick=()=>by('guide').showModal();
+by('dismiss').onclick=()=>by('guide').close();
+by('copyDismiss').onclick=()=>by('copyDialog').close();
+by('copyPath').onclick=copy;
+by('copyCamera').onclick=()=>copyValue(by('cameraName').textContent,'机位名称');
+by('prev').onclick=()=>step(-1);
+by('next').onclick=()=>step(1);
+by('large').onclick=()=>wide(!state.large);
+by('close').onclick=()=>wide(false);
+by('zoomIn').onclick=()=>zoom(state.zoom*1.5);
+by('zoomOut').onclick=()=>zoom(state.zoom/1.5);
+by('zoomHome').onclick=home;
+// Some touch engines omit a synthetic click immediately after a fast swipe.
+// Reset is idempotent. Only accept a short tap that ends inside the button.
+let homeTap=null;
+by('zoomHome').addEventListener('pointerdown',e=>{
+ homeTap=e.pointerType==='touch'?{id:e.pointerId,x:e.clientX,y:e.clientY}:null;
+});
+by('zoomHome').addEventListener('pointercancel',()=>homeTap=null);
+by('zoomHome').addEventListener('pointerup',e=>{
+ const start=homeTap;homeTap=null;
+ if(!start||e.pointerId!==start.id||Math.hypot(e.clientX-start.x,e.clientY-start.y)>10)return;
+ const b=e.currentTarget.getBoundingClientRect();
+ if(e.clientX>=b.left&&e.clientX<=b.right&&e.clientY>=b.top&&e.clientY<=b.bottom)home();
+});
+range.oninput=e=>setMix(+e.target.value);
+by('query').oninput=e=>{state.query=e.target.value;filterList()};
+box.addEventListener('click',e=>{
+ const row=e.target.closest('button');
+ if(!row)return;
+ goList(row.dataset.id);
+ if(matchMedia('(max-width:920px)').matches)by('focus').scrollIntoView({block:'start'});
+});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b)return;
+ const d=b.dataset;
+ if('filter'in d){state.filter=d.filter;filterList();reveal()}
+ if(d.mode)nav(d.mode);
+ if(d.go)nav(d.go);
+ if(d.shot)gotoModel(state.k,d.shot,false);
+ if(d.mix)setMix(+d.mix);
+ if(d.k&&(state.k!==d.k||state.station))change('map/'+d.k);
+});
+view.addEventListener('dblclick',e=>{
+ if(e.target.closest('.pin')){const k=e.target.closest('.pin').dataset.k;wide(false);gotoModel(k);return}
+ if(e.target.closest('button'))return;
+ zoom(state.zoom===1?2.25:1,e.clientX,e.clientY);
+});
+const fingers=new Map();
+let pinch=null,firstMix=0;
+function resetPointers(){
+ fingers.clear();drag=pinch=null;view.classList.remove('drag');
+}
+function startDrag(id,x,y,mix){
+ drag={mix,id,x,y,x0:state.x,y0:state.y,pan:state.mode==='look',a:around.yaw,b:around.pitch};
+}
+function span(){
+ const [a,b]=fingers.values(),r=view.getBoundingClientRect();
+ return {x:(a.x+b.x-r.left-r.right)/2,y:(a.y+b.y-r.top-r.bottom)/2,
+         d:Math.max(14,Math.hypot(a.x-b.x,a.y-b.y))};
+}
+view.addEventListener('pointerdown',e=>{
+ if(e.button!==0||e.target.closest('button'))return;
+ const multi=e.pointerType==='touch'&&(state.large||state.mode==='look'||state.zoom>1);
+ if(multi){
+  if(fingers.size>=2)return;
+  if(!fingers.size)firstMix=state.mix;
+  fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  view.setPointerCapture(e.pointerId);
+  if(fingers.size===2){
+   e.preventDefault();
+   if(drag&&drag.mix)setMix(firstMix);
+   drag=null;pinch={...span(),z:state.zoom,x0:state.x,y0:state.y,a:around.yaw,b:around.pitch,f:around.f};
+   view.classList.add('drag');return;
+  }
+ }
+ const mix=e.target===range;
+ if(!mix&&state.zoom===1&&state.mode!=='look')return;
+ if(mix){e.preventDefault();range.focus({preventScroll:true})}
+ startDrag(e.pointerId,e.clientX,e.clientY,mix);
+ if(!multi)view.setPointerCapture(e.pointerId);
+ if(mix)move(e);else view.classList.add('drag');
+});
+function move(e){
+ if(fingers.has(e.pointerId)){
+  fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pinch&&fingers.size===2){
+   const a=pinch,m=span(),z=a.z*m.d/a.d;
+   if(state.mode==='look'){
+    state.zoom=Math.max(.78,Math.min(3.5,z));
+    const f=a.f*state.zoom/a.z,deg=180/Math.PI;
+    turn(a.a+deg*(Math.atan2(a.x,a.f)-Math.atan2(m.x,f)),
+         a.b+deg*(Math.atan2(m.y,f)-Math.atan2(a.y,a.f)));
+   }else{
+    state.zoom=Math.max(1,Math.min(6,z));
+    state.x=m.x+(a.x0-a.x)*state.zoom/a.z;
+    state.y=m.y+(a.y0-a.y)*state.zoom/a.z;
+    fitPan();
+   }
+   return;
+  }
+ }
+ if(!drag||drag.id!==e.pointerId)return;
+ if(drag.pan){
+  const scale=180/Math.PI/Math.max(1,around.f);
+  turn(drag.a-(e.clientX-drag.x)*scale,drag.b+(e.clientY-drag.y)*scale);
+ }else if(drag.mix){
+  const rect=view.getBoundingClientRect();
+  setMix((e.clientX-rect.left)/rect.width*100);
+ }else{
+  state.x=drag.x0+e.clientX-drag.x;state.y=drag.y0+e.clientY-drag.y;fitPan();
+ }
+}
+view.addEventListener('pointermove',move);
+function lift(e){
+ if(fingers.delete(e.pointerId)){
+  pinch=null;
+  if(fingers.size===1){
+   const [[id,p]]=fingers;
+   startDrag(id,p.x,p.y,false);return;
+  }
+ }else if(!drag||drag.id!==e.pointerId)return;
+ drag=null;view.classList.remove('drag');
+}
+for(const evt of ['pointerup','pointercancel','lostpointercapture'])view.addEventListener(evt,lift);
+view.addEventListener('wheel',e=>{
+ if(!state.large||e.ctrlKey)return;
+ e.preventDefault();zoom(state.zoom*(e.deltaY>0?.84:1/.84),e.clientX,e.clientY);
+},{passive:false});
+document.addEventListener('keydown',e=>{
+ if(document.querySelector('dialog[open]')||e.metaKey||e.altKey||e.ctrlKey)return;
+ if(e.key==='Escape'&&state.large){wide(false);return}
+ if(e.target.matches('input,textarea'))return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+ if(e.key==='+'||e.key==='=')zoom(state.zoom*1.5);
+ if(e.key==='-')zoom(state.zoom/1.5);
+ if(e.key==='0'||(state.mode==='look'&&e.key==='Home')){e.preventDefault();home()}
+ if(state.mode==='look'){
+  const dir={w:[0,10],s:[0,-10],a:[-15,0],d:[15,0]}[e.key.toLowerCase()];
+  if(dir){e.preventDefault();turn(around.yaw+dir[0]/state.zoom,around.pitch+dir[1]/state.zoom)}
+ }
+});
+window.addEventListener('resize',()=>{if(state.station&&state.zoom>1)centerOn(state.k);else fitPan()});
+window.addEventListener('hashchange',loadHash);
+by('panoMode').hidden=!looks.length;
+setupPins();
+loadHash();</script>
+</body></html>
